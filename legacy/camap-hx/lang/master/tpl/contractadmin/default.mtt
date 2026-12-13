@@ -1,0 +1,135 @@
+::use 'design.mtt'::
+::set viewButton = "no"::
+<div class="col-md-12">
+
+	<div class="article" id="contracts">
+		<h2>
+			::if getParam("old"):: 
+			::_("Old catalogs")::
+			::else::
+			::_("Catalogs")::
+			::end::
+		</h2>
+		
+		<table class="table">
+			::foreach c contracts::
+				::if c.endDate!=null && c.endDate.getTime() < now().getTime()::
+					::set class = "disabled"::
+				::elseif c.startDate!=null && c.startDate.getTime() > now().getTime()::
+					::set class = "disabled"::
+				::else::
+					::set class = ""::
+				::end::
+				<tr  class="::class::" >
+					<td>
+						<!-- CSA MODE GROUP -->	
+						::if c.isConstantOrdersCatalog()::
+							<div class="tag big" data-toggle="tooltip" title="Contrat AMAP classique">
+								<i class="icon icon-refresh"></i>
+							</div>
+						::else::
+							::set title = "Catalogue standard (commande variable)"::								
+							::set title = "Contrat AMAP variable"::								
+							<div class="tag big" data-toggle="tooltip" title="::title::">
+								<i class="icon icon-basket"></i>
+							</div>
+						::end::
+					</td>
+					<td style="display: flex; flex-flow: row; align-items:center">
+						<a href="/vendor/view/::c._vendor.id::" style="display: flex; flex-flow: row; align-items:center">
+							<div class="productImg sm"
+								style="background-image:url('::c._vendor.getImage()::?v=2');margin: 0 4px 0 0;">
+							</div>
+							::c._vendor.name::
+						</a>
+					</td>
+					<td>
+						<a href="/contractAdmin/view/::c.id::">
+							::c.name::
+						</a>							
+					</td>
+					<td style="font-size:0.9em;">
+						du ::dDate(c.startDate)::<br/>
+						au ::dDate(c.endDate)::
+					</td>
+					<td>
+						<div class="btn-group" role="group">
+						::if(user.canManageContract(c))::
+							$$edit(::_("Manage")::,/contractAdmin/view/::c.id::)
+							::set viewButton = "yes"::
+						::end::
+						</div>
+					</td>
+				</tr>
+			::end::
+		</table>
+	
+		
+		::if user.canManageAllContracts():: 
+		<a href="/contract/defineVendor/" class="btn btn-default btn-sm"><i class="icon icon-search"></i> Chercher un producteur</a>		
+		::end::
+
+		<a href="/contractAdmin?old=1" class="btn btn-default btn-sm"><span class="glyphicon glyphicon-folder-close"></span> Anciens catalogues</a>
+
+		::if (user.canManageAllContracts() || viewButton == "yes"):: 
+		<div class="dropdown" style="display:inline-block;">
+		  <button class="btn btn-default btn-sm dropdown-toggle btn-noAntiDoubleClick" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+			<i class="icon icon-list"></i> ::_("Global orders view")::
+			<span class="caret"></span>
+		  </button>
+		  <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+			::if user.canManageAllContracts()::
+			<li><a href="/contractAdmin/ordersByDate">::_("Same day")::</a></li>
+			::end::
+			<li><a href="/contractAdmin/ordersByTimeFrame">::_("Timeframe")::</a></li>
+		  </ul>
+		</div>
+
+		<a href="/contractAdmin/exportSubscriptions" class="btn btn-default btn-sm">
+			<i class="icon icon-euro"></i> ::_("Export subscriptions")::
+		</a>
+		::end::
+	</div>
+</div>
+
+<div class="col-md-12">
+	<div class="article" id="vendors">
+		<h2>::_("Farmers")::</h2>
+		<div class="row">
+			::foreach v vendors::
+			<a href="/vendor/view/::v.id::">
+				<div class="col-md-4" style="height:unset;border-spacing: 4px;border:1px solid #e0e0e0; border-radius: 4px">
+					<div class="row">
+						<div class="col-md-2">
+							<div class="productImg" style="background-image:url('::v.getImage()::');width:48px;height:48px;"></div>
+						</div>
+						<div class="col-md-6">
+							<b>::v.name::</b><br/>
+							<span style="font-size: 12px; color:black">::v.zipCode:: ::v.city::</span>
+						</div>
+						<div class="col-md-4">
+							<div class="btn-group" role="group" ::cond v.userId == null::>
+								$$edit(Modifier,/vendor/edit/::v.id::)
+								$$edit(Image,/vendor/addImage/::v.id::)
+							</div>
+						</div>
+						<div class="col-md-12">
+							::if(v.isDisabled())::
+							<br/><div class="alert alert-danger"><i class="icon icon-alert"></i><b> Producteur désactivé:</b> Contactez le support<br/></div>
+							::end::
+						</div>
+					</div>
+				</div>
+			</a>
+			::end::
+		</div>
+		<br/>
+		<div class="alert alert-warning text-center">Pour référencer un nouveau producteur, cliquez sur "Chercher un producteur"</div>
+	</div>
+	
+</div>
+
+
+
+	
+::end::

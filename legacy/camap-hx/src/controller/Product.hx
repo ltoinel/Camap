@@ -1,0 +1,199 @@
+package controller;
+
+import Common;
+import form.CamapForm;
+import service.ProductService;
+import sugoi.form.validators.Validator;
+
+using Std;
+
+class UnchangedValidator<T> extends Validator<T> {
+	private var ref:T;
+	private var changeError:String;
+
+	public function new(ref:T, changeError:String) {
+		super();
+		this.ref = ref;
+		this.changeError = changeError;
+	}
+
+	override public function isValid(value) {
+		if (value != ref)
+			errors.add(this.changeError);
+		return value == ref;
+	}
+}
+
+class Product extends Controller {
+	public function new() {
+		super();
+		view.nav = ["contractadmin", "products"];
+	}
+
+	@tpl('form.mtt')
+	function doEdit(product:db.Product) {
+		if (!app.user.canManageContract(product.catalog))
+			throw t._("Forbidden access");
+
+		var f = ProductService.getForm(product);
+
+		var hasOrders = !db.UserOrder.manager.search($productId == product.id, {limit: 1}).isEmpty();
+
+		var oldPrice = {
+			price: product.price,
+			qt: product.qt,
+			unitType: product.unitType
+		};
+		if (hasOrders) {
+			checkToken();
+			var dupUrl = "/product/copyAndDiscard/" + product.id + "?token=" + view.token;
+			var price = f.getElement("price");
+			f.addElement(new sugoi.form.elements.Html("price_immutable", t._("::price::<br/>
+					Ce produit a déja des commandes passées ou en cours, vous ne pouvez pas modifier son prix.<br/>
+					Vous pouvez le <a href=\"::url::\"class=\"btn btn-primary btn-sm\">Désactiver et créer une copie</a>", {price: view.formatNum(product.price)
+					+ '&nbsp;' + view.currency(),
+					url: dupUrl
+				}), price.label), f.getElements().indexOf(price));
+			price.remove();
+			var qt = f.getElement("qt");
+			f.addElement(new sugoi.form.elements.Html("quantity_immutable", t._("
+					::qt:: ::unitType::<br/>
+					Ce produit a déja des commandes passées ou en cours, vous ne pouvez pas modifier son unité de base.<br/>
+					Vous pouvez le <a href=\"::url::\"class=\"btn btn-primary btn-sm\">Désactiver et créer une copie</a>", {
+					qt: product.qt,
+					unitType: Formatting.unit(product.unitType),
+					url: dupUrl
+				}), qt.label), f.getElements().indexOf(qt));
+			qt.remove();
+			f.removeElementByName("unitType");
+		}
+
+		if (f.isValid()) {
+			f.toSpod(product);
+			ProductService.updateProductStocksConfiguration(f, product);
+
+			try {
+				if (hasOrders) {
+					if (product.price != oldPrice.price)
+						throw new tink.core.Error("Ce produit a déjà des commandes passées ou en cours, vous ne pouvez pas modifier son prix");
+					if (product.qt != oldPrice.qt)
+						throw new tink.core.Error("Ce produit a déjà des commandes passées ou en cours, vous ne pouvez pas modifier son unité de base");
+					if (product.unitType != oldPrice.unitType)
+						throw new tink.core.Error("Ce produit a déjà des commandes passées ou en cours, vous ne pouvez pas modifier son unité de base");
+				}
+
+				ProductService.check(product);
+			} catch (e:tink.core.Error) {
+				throw Error(sugoi.Web.getURI(), e.message);
+			}
+			app.event(EditProduct(product));
+			product.update();
+			throw Ok('/contractAdmin/products/' + product.catalog.id, t._("The product has been updated"));
+		} else {
+			app.event(PreEditProduct(product));
+		}
+
+		CamapForm.addRichText(f, 'textarea');
+
+		view.form = f;
+		view.title = t._("Modify a product");
+	}
+
+	@tpl("form.mtt")
+	public function doInsert(contract:db.Catalog) {
+		if (!app.user.isContractManager(contract))
+			throw Error("/", t._("Forbidden action"));
+
+		var product = new db.Product();
+		var f = ProductService.getForm(null, contract);
+
+		if (f.isValid()) {
+			f.toSpod(product);
+			product.catalog = contract;
+			// update stockValue if needed
+			if (product.catalog.hasStockManagement()) {
+				switch product.stockTracking {
+					case Global:
+						product.stock = f.getValueOf("stock") != null ? (f.getValueOf("stock") : Float) : null;
+					case PerDistribution:
+						switch product.stockTrackingPerDistrib {
+							case AlwaysTheSame: product.stock = Std.parseFloat(App.current.params.get(f.name + "_stock_AlwaysTheSame"));
+							case FrequencyBased: product.stock = Std.parseFloat(App.current.params.get(f.name + "_stock_FrequencyBased"));
+							case PerPeriod: if (product.stock == null) product.stock = 0;
+						}
+					case Disabled:
+				}
+			}
+
+			try {
+				ProductService.check(product);
+			} catch (e:tink.core.Error) {
+				throw Error(sugoi.Web.getURI(), e.message);
+			}
+
+			app.event(NewProduct(product));
+			product.insert();
+			// the product must exists for the stockConfiguration to work, so update the stockConfig after creating the product
+			ProductService.updateProductStocksConfiguration(f, product);
+
+			throw Ok('/contractAdmin/products/' + product.catalog.id, t._("The product has been saved"));
+		} else {
+			app.event(PreNewProduct(contract));
+		}
+
+		CamapForm.addRichText(f, 'textarea');
+		view.form = f;
+		view.title = t._("Key-in a new product");
+	}
+
+	public function doDelete(p:db.Product) {
+		if (!app.user.canManageContract(p.catalog))
+			throw t._("Forbidden access");
+
+		if (checkToken()) {
+			app.event(DeleteProduct(p));
+
+			var orders = db.UserOrder.manager.search($productId == p.id, false);
+			if (orders.length > 0) {
+				throw Error("/contractAdmin", t._("Not possible to delete this product because some orders are referencing it"));
+			}
+			var cid = p.catalog.id;
+			p.lock();
+			p.delete();
+
+			throw Ok("/contractAdmin/products/" + cid, t._("Product deleted"));
+		}
+		throw Error("/contractAdmin", t._("Token error"));
+	}
+
+	public function doCopyAndDiscard(p:db.Product) {
+		if (!app.user.canManageContract(p.catalog))
+			throw t._("Forbidden access");
+
+		if (checkToken()) {
+			p.lock();
+			var p2 = p.clone();
+			p2.insert();
+
+			p.active = false;
+			p.update();
+
+			throw Ok("/contractAdmin/products/" + p.catalog.id, t._("Product copied"));
+		}
+		throw Error("/contractAdmin", t._("Token error"));
+	}
+
+	/**
+	 * Former CSV import page : import and export are now handled by a camap-ts module
+	 */
+	function doImport(c:db.Catalog) {
+		throw Redirect("/contractAdmin/productsCsv/" + c.id);
+	}
+
+	/**
+	 * Former CSV export : import and export are now handled by a camap-ts module
+	 */
+	public function doExport(c:db.Catalog) {
+		throw Redirect("/contractAdmin/productsCsv/" + c.id);
+	}
+}

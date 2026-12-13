@@ -1,0 +1,2849 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../src/form/StockTrackingPerDistribForm.hx:1628 ../src/form/StockTrackingPerDistribForm.hx:1974 ../src/form/StockTrackingPerDistribForm.hx:3597
+msgid "le stock doit être un nombre."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:2255
+msgid "la date de début de l'alternance des stocks est obligatoire."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:2569
+msgid "il faut choisir un fréquence d'alternance des stocks (1/2, 1/3 ou 1/4)."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:3198
+msgid ""
+"une erreur est survenue au niveau de la définition des périodes. Chaque période "
+"doit comporter une distribution de début, de fin et un stock."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:4885
+msgid "A chaque distribution, le stock défini sera disponible à la vente."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:6199 ../src/form/StockTrackingPerDistribForm.hx:9274
+msgid "Cette fonctionnalité nécessite que des distributions soient planifiées."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:6312
+msgid ""
+"Le stock définit ici sera disponible uniquement à la fréquence choisir et "
+"égal à 0 sinon."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:6432
+msgid ""
+"La date de départ permet de choisir la première date de distribution où le "
+"produit est disponible."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:7957
+msgid ""
+"Fréquence choisie (1/2 = 1 distribution sur 2 à partir de la Date de départ "
+"de l'alternance)"
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:9387
+msgid ""
+"Vous pouvez définir ici une ou plusieurs périodes pour lesquelles indiquer "
+"un stock disponible à chaque distribution. Le stock des distributions non "
+"incluses dans les périodes définies sera égale à 0."
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:9731
+msgid "Add period"
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:10365
+msgid "Première distribution de la période"
+msgstr ""
+
+#: ../src/form/StockTrackingPerDistribForm.hx:11344
+msgid "Remove"
+msgstr ""
+
+#: ../src/payment/Check.hx:334
+msgid "Check"
+msgstr ""
+
+#: ../src/payment/Cash.hx:318
+msgid "Cash"
+msgstr ""
+
+#: ../src/payment/MoneyPot.hx:313
+msgid "Money pot"
+msgstr ""
+
+#: ../src/payment/OnTheSpotPayment.hx:493
+msgid "On the spot payment"
+msgstr ""
+
+#: ../src/payment/Transfer.hx:354
+msgid "Bank transfer"
+msgstr ""
+
+#: ../src/controller/Controller.hx:641
+msgid "You should be logged in to perform this action."
+msgstr ""
+
+#: ../src/controller/Vendor.hx:498
+msgid "Vendor is no Longer available"
+msgstr ""
+
+#: ../src/controller/Vendor.hx:2413
+msgid "This supplier has been updated"
+msgstr ""
+
+#: ../src/controller/Amap.hx:794
+msgid "You don't have access to this section"
+msgstr ""
+
+#: ../src/controller/Amap.hx:2106
+msgid "The group has been updated."
+msgstr ""
+
+#: ../src/controller/User.hx:3892
+msgid "Please key-in your E-Mail address"
+msgstr ""
+
+#: ../src/controller/User.hx:4050
+msgid "Your new password"
+msgstr ""
+
+#: ../src/controller/User.hx:4186
+msgid "Again your new password"
+msgstr ""
+
+#: ../src/controller/User.hx:4789
+msgid "This E-mail is not linked to a known account"
+msgstr ""
+
+#: ../src/controller/User.hx:5210
+msgid "Password change"
+msgstr ""
+
+#: ../src/controller/User.hx:5620
+msgid "Invalid request"
+msgstr ""
+
+#: ../src/controller/User.hx:6333
+msgid "New password confirmed"
+msgstr ""
+
+#: ../src/controller/User.hx:6676
+msgid "You must key-in two times the same password"
+msgstr ""
+
+#: ../src/controller/User.hx:6903
+msgid "Create a password for your account"
+msgstr ""
+
+#: ../src/controller/User.hx:7538 ../src/service/WaitingListService.hx:1442
+msgid "You are already member of this group."
+msgstr ""
+
+#: ../src/controller/User.hx:7773
+msgid ""
+"A new member joined the group without ordering : <br/><strong>::newMember::</strong><br/> "
+"<a href='::url::'>See contact details</a>"
+msgstr ""
+
+#: ../src/controller/User.hx:8017
+msgid "New member"
+msgstr ""
+
+#: ../src/controller/User.hx:8106 ../src/controller/Main.hx:8841
+msgid ""
+"You're now a member of \"::group::\" ! You'll receive an email as soon as "
+"next order will open"
+msgstr ""
+
+#: ../src/controller/Place.hx:959 ../src/controller/Place.hx:1682 ../src/controller/Group.hx:4226 ../src/db/Place.hx:1435 ../src/service/VendorService.hx:2822
+msgid "Country"
+msgstr ""
+
+#: ../src/controller/Place.hx:1222
+msgid ""
+"Oops, we're unable to find where is located this address. This place will "
+"not be shown on the map."
+msgstr ""
+
+#: ../src/controller/Place.hx:1393
+msgid "this place has been updated"
+msgstr ""
+
+#: ../src/controller/Place.hx:1469
+msgid "Edit a place"
+msgstr ""
+
+#: ../src/controller/Place.hx:2029
+msgid "The place has been registred"
+msgstr ""
+
+#: ../src/controller/Place.hx:2107
+msgid "Register a new delivery place"
+msgstr ""
+
+#: ../src/controller/Place.hx:2371
+msgid ""
+"You can't delete this place because one or more distributions are linked "
+"to this place."
+msgstr ""
+
+#: ../src/controller/Place.hx:2523
+msgid "Place deleted"
+msgstr ""
+
+#: ../src/controller/Media.hx:2007 ../src/controller/SubscriptionAdmin.hx:1936 ../src/controller/Documents.hx:3134 ../src/controller/Product.hx:5414 ../src/controller/Product.hx:5797 ../src/controller/ContractAdmin.hx:37368
+msgid "Token error"
+msgstr ""
+
+#: ../src/controller/Member.hx:1104
+msgid "This person does not belong to your group"
+msgstr ""
+
+#: ../src/controller/Member.hx:3160
+msgid "You cannot do that."
+msgstr ""
+
+#: ../src/controller/Member.hx:3258
+msgid "You cannot delete yourself."
+msgstr ""
+
+#: ../src/controller/Member.hx:3450
+msgid ""
+"Warning, this account has orders. <a class='btn btn-default btn-xs' href='/member/delete/::userid::?token=::argstoken::&confirm=1'>Remove "
+"anyway</a>"
+msgstr ""
+
+#: ../src/controller/Member.hx:3781
+msgid "::user:: has been removed from your group"
+msgstr ""
+
+#: ../src/controller/Member.hx:3892
+msgid "This person does not belong to \"::amapname::\""
+msgstr ""
+
+#: ../src/controller/Distribution.hx:1981 ../src/controller/ContractAdmin.hx:19859 ../src/controller/ContractAdmin.hx:21734 ../src/controller/ContractAdmin.hx:27224 ../src/controller/ContractAdmin.hx:28687 ../src/controller/ContractAdmin.hx:31152 ../src/controller/ContractAdmin.hx:31660
+msgid "You do not have the authorization to manage this contract"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:4298
+msgid "One person per page"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:4358
+msgid "One person per page sorted by catalog"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:4431
+msgid "All"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:4475
+msgid "All but without prices and totals"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:4596
+msgid "Font size"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:7204 ../src/controller/Distribution.hx:7785 ../src/controller/Distribution.hx:24370 ../src/controller/Product.hx:3391 ../src/controller/ContractAdmin.hx:2729 ../src/controller/ContractAdmin.hx:34252 ../src/controller/Contract.hx:892 ../src/controller/Contract.hx:3225 ../src/controller/Contract.hx:3619
+msgid "Forbidden action"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:8439
+msgid "The distribution has been deleted"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:8525
+msgid "Bad token"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:9408 ../src/controller/Distribution.hx:14939 ../src/db/MultiDistrib.hx:8250
+msgid "Orders opening date"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:9519 ../src/controller/Distribution.hx:15079 ../src/db/MultiDistrib.hx:8301
+msgid "Orders closing date"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:10127 ../src/controller/Distribution.hx:13187
+msgid "The distribution has been proposed to the supplier, please wait for its validation"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:10314 ../src/controller/Distribution.hx:16309 ../src/controller/Distribution.hx:21380
+msgid "The distribution has been recorded"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:13928
+msgid "The delivery is now up to date"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:14011
+msgid "Modify a delivery"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:14559 ../src/controller/Distribution.hx:19909 ../src/controller/Distribution.hx:22577 ../src/controller/Distribution.hx:24992
+msgid "End time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:16177
+msgid "Distribution request sent"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:16460
+msgid "Create a distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:19553 ../src/controller/Distribution.hx:21802
+msgid "Distribution date"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:19724 ../src/controller/Distribution.hx:22200 ../src/controller/Distribution.hx:24795
+msgid "Start time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:21253
+msgid "The distribution has been recorded, please define which roles are needed."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:21472
+msgid "Create a general distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:22881 ../src/controller/Distribution.hx:29396 ../lang/master/tpl/design.mtt:2022 ../lang/master/tpl/design.mtt:3988 ../lang/master/tpl/contractadmin/default.mtt:186
+msgid "Catalogs"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:24054
+msgid "The distribution has been updated"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:24137
+msgid "Edit a general distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:25343 ../src/controller/Distribution.hx:28732
+msgid "Opening time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:25642 ../src/controller/Distribution.hx:29050
+msgid "Closing time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:27124 ../src/controller/Distribution.hx:30426
+msgid "The delivery has been saved"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:27297
+msgid "Schedule a recurrent delivery"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:28158
+msgid "Distributions start time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:28398
+msgid "Distributions end time"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:30895
+msgid "Recurrent deliveries deleted"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:33111
+msgid "Volunteer Roles have been saved for this distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:33689
+msgid "You need to first select the volunteer roles for this distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:34162
+msgid "No volunteer assigned"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:34603
+msgid "Volunteers have been assigned to roles for this distribution"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:34693
+msgid "Select a volunteer for each role for this multidistrib"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:35510
+msgid "There is no volunteer to remove for this role!"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:35641
+msgid "You can only remove yourself from a role."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:35752
+msgid ""
+"Reason for leaving the role. Please note: a withdrawal notification including "
+"the content of this message will be sent by email to all members of the group"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:36223
+msgid "You have been successfully removed from this role."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:36303
+msgid "Enter the reason why you are leaving this role."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:37138
+msgid "You have been successfully assigned to the selected role."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:39979
+msgid "Undelivered product"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:40236 ../src/controller/Distribution.hx:41712
+msgid "Please select a product"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:40610
+msgid "The undelivered product has been removed from ::n:: orders."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:40731
+msgid "Remove an undelivered product from orders"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:41352
+msgid "Product which price has changed"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:41475
+msgid "New price"
+msgstr ""
+
+#: ../src/controller/Distribution.hx:42254
+msgid "The price of ::product:: has been modified to ::price:: in orders."
+msgstr ""
+
+#: ../src/controller/Distribution.hx:42411
+msgid "Change the price of a product in orders"
+msgstr ""
+
+#: ../src/controller/Cron.hx:3702
+msgid "Instructions for the volunteers of the ::date:: distribution"
+msgstr ""
+
+#: ../src/controller/Cron.hx:3878
+msgid "::date:: from ::startHour:: to ::endHour::"
+msgstr ""
+
+#: ../src/controller/Cron.hx:16033
+msgid "Your activity in the group ::group::"
+msgstr ""
+
+#: ../src/controller/Cron.hx:19807
+msgid "Do not forget the delivery on <b>::day::</b> from ::from:: to ::to::<br/>"
+msgstr ""
+
+#: ../src/controller/Cron.hx:20019
+msgid "Your products to collect :"
+msgstr ""
+
+#: ../src/controller/Cron.hx:20259 ../lang/master/tpl/contractadmin/orders.mtt:6108
+msgid "alternated with"
+msgstr ""
+
+#: ../src/controller/Cron.hx:20830 ../src/controller/Cron.hx:24032
+msgid "Distribution on ::date::"
+msgstr ""
+
+#: ../src/controller/Cron.hx:23081
+msgid "Opening of orders for the delivery of <b>::date::</b>"
+msgstr ""
+
+#: ../src/controller/Cron.hx:23221
+msgid "The following suppliers are involved :"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:520 ../src/controller/Transaction.hx:2937 ../src/controller/Transaction.hx:4278 ../src/controller/Transaction.hx:4588 ../src/controller/SubscriptionAdmin.hx:15767
+msgid "Action forbidden"
+msgstr ""
+
+#. label or name for a payment
+#: ../src/controller/Transaction.hx:778 ../src/controller/Transaction.hx:3286
+msgid "Label"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:905 ../src/controller/Transaction.hx:3416 ../src/controller/SubscriptionAdmin.hx:16486
+msgid "Amount"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:985 ../src/controller/Transaction.hx:3508 ../src/controller/SubscriptionAdmin.hx:16568 ../src/db/MultiDistrib.hx:8142 ../src/db/Distribution.hx:6244 ../lang/master/tpl/contractadmin/selectDistrib.mtt:410
+msgid "Date"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:1314 ../src/controller/SubscriptionAdmin.hx:17014
+msgid "Payment type"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:2462 ../src/controller/SubscriptionAdmin.hx:17580
+msgid "Record a payment for ::user::"
+msgstr ""
+
+#: ../src/controller/Transaction.hx:3789
+msgid "Operation updated"
+msgstr ""
+
+#: ../src/controller/SubscriptionAdmin.hx:17531
+msgid "Payment recorded"
+msgstr ""
+
+#: ../src/controller/Group.hx:2859
+msgid "Leave a message"
+msgstr ""
+
+#: ../src/controller/Group.hx:3029
+msgid ""
+"Your subscription to the waiting list has been recorded. You will receive "
+"an e-mail as soon as your request is processed."
+msgstr ""
+
+#: ../src/controller/Group.hx:3276
+msgid "Subscription to \"::groupeName::\" waiting list"
+msgstr ""
+
+#: ../src/controller/Group.hx:3638
+msgid "You've been removed from the waiting list"
+msgstr ""
+
+#: ../src/controller/Group.hx:4330 ../src/controller/Install.hx:536
+msgid "Name of your group"
+msgstr ""
+
+#: ../src/controller/Product.hx:729 ../src/controller/Product.hx:4947 ../src/controller/Product.hx:5544 ../src/controller/Product.hx:5954 ../src/controller/ContractAdmin.hx:28099 ../src/controller/ContractAdmin.hx:36418 ../src/controller/api/Order.hx:1332
+msgid "Forbidden access"
+msgstr ""
+
+#: ../src/controller/Product.hx:1214
+msgid ""
+"::price::<br/>
+					Ce produit a déja des commandes passées ou en cours, "
+"vous ne pouvez pas modifier son prix.<br/>
+					Vous pouvez le <a href=\"::url::\"class=\"btn "
+"btn-primary btn-sm\">Désactiver et créer une copie</a>"
+msgstr ""
+
+#: ../src/controller/Product.hx:1706
+msgid ""
+"
+					::qt:: ::unitType::<br/>
+					Ce produit a déja des commandes passées "
+"ou en cours, vous ne pouvez pas modifier son unité de base.<br/>
+					Vous "
+"pouvez le <a href=\"::url::\"class=\"btn btn-primary btn-sm\">Désactiver "
+"et créer une copie</a>"
+msgstr ""
+
+#: ../src/controller/Product.hx:3064
+msgid "The product has been updated"
+msgstr ""
+
+#: ../src/controller/Product.hx:3230
+msgid "Modify a product"
+msgstr ""
+
+#: ../src/controller/Product.hx:4654
+msgid "The product has been saved"
+msgstr ""
+
+#: ../src/controller/Product.hx:4817
+msgid "Key-in a new product"
+msgstr ""
+
+#: ../src/controller/Product.hx:5162
+msgid "Not possible to delete this product because some orders are referencing it"
+msgstr ""
+
+#: ../src/controller/Product.hx:5353
+msgid "Product deleted"
+msgstr ""
+
+#: ../src/controller/Product.hx:5737
+msgid "Product copied"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:839
+msgid "Duties configuration"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:953
+msgid "Masquer les catalogues expirés depuis plus de… (jours)"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:1134
+msgid "Delays and messages"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:1225
+msgid "Number of days before duty periods open to volunteers (between 7 and 365)"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:1412
+msgid "Authorize the sending of information emails to volunteers"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:1592
+msgid "Number of days before duty period to send mail"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:1760
+msgid "Email body sent to volunteers"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:2227
+msgid "Authorize the sending of alert emails to free volunteers"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:2403
+msgid "Number of days before duty period to send mail for vacant volunteer roles"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:2603
+msgid "Alert email body"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:4507
+msgid "Your changes have been successfully saved."
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:4904 ../src/controller/amapadmin/Volunteers.hx:6822 ../src/controller/ContractAdmin.hx:5344 ../src/controller/ContractAdmin.hx:6423
+msgid "Volunteer role name"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:5000 ../src/controller/amapadmin/Volunteers.hx:6923 ../lang/master/tpl/amapadmin/volunteers/default.mtt:256
+msgid "Enabled by default on all distributions"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:5472 ../src/controller/ContractAdmin.hx:6101
+msgid "Volunteer Role has been successfully added"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:5549 ../src/controller/ContractAdmin.hx:6173
+msgid "Create a volunteer role"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:7350 ../src/controller/ContractAdmin.hx:6625
+msgid "Volunteer Role has been successfully updated"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:7430 ../src/controller/ContractAdmin.hx:6699
+msgid "Edit a volunteer role"
+msgstr ""
+
+#: ../src/controller/amapadmin/Volunteers.hx:7851 ../src/controller/ContractAdmin.hx:7146
+msgid "Volunteer Role has been successfully deleted"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:867
+msgid "You don't have the authorization to manage contracts"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:7546 ../src/controller/ContractAdmin.hx:8689 ../src/controller/AmapAdmin.hx:646
+msgid "Access forbidden"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:8773
+msgid "Please activate stock management to access this screen."
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:9135
+msgid "Copy products in: "
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:9443
+msgid "Copy products from: "
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:9560
+msgid "Delete existing products (all orders will be deleted!)"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:10123
+msgid "Products copied from "
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:11131 ../src/db/Subscription.hx:5770 ../src/db/Catalog.hx:13298 ../lang/master/tpl/contractadmin/view.mtt:703
+msgid "Start date"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:11276 ../src/db/Subscription.hx:5805 ../src/db/Catalog.hx:13391 ../lang/master/tpl/contractadmin/view.mtt:796
+msgid "End date"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:11659 ../src/controller/ContractAdmin.hx:14162
+msgid "Global view of orders"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:12690 ../src/controller/ContractAdmin.hx:15270 ../src/service/ReportService.hx:3817
+msgid "There is no delivery at this date"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:13780
+msgid "Delivery date"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:14207
+msgid "This page allows you to have a global view on orders of all catalogs"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:14300
+msgid "<br/>Select a delivery date:"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:16999
+msgid "There is no delivery during this period"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:19182
+msgid "Orders from the ::fromDate:: to the ::toDate:: per supplier.csv"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:20398 ../src/controller/ContractAdmin.hx:20499
+msgid "The order has been deleted."
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:21211 ../src/service/OrderService.hx:20501
+msgid "Delivery ::contractName:: "
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:21464 ../src/service/OrderService.hx:20837
+msgid "Per member"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:22326
+msgid "Prices are now up to date."
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:22547 ../src/controller/api/Order.hx:1439
+msgid "You do not have the authorization to manage this catalog"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:22755
+msgid "Name of the new catalog"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:23145
+msgid "Copy products"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:23195
+msgid "None"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:23234
+msgid "All Products"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:23296
+msgid "Only active products"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:23525
+msgid "Copy deliveries"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:26907
+msgid "The catalog has been duplicated"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:27598
+msgid "There is no delivery in this catalog, please create at least one distribution."
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:30898
+msgid "Distribution date added"
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:36787
+msgid "You cannot delete this catalog because some orders are linked to it."
+msgstr ""
+
+#: ../src/controller/ContractAdmin.hx:37306
+msgid "Catalog deleted"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:856 ../src/controller/AmapAdmin.hx:10688
+msgid "Means of payment"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3147 ../src/db/Subscription.hx:5737 ../lang/master/tpl/distribution/volunteersParticipation.mtt:652
+msgid "Member"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3271
+msgid "Group administrator"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3340
+msgid "Membership management"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3410
+msgid "Messages"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3760 ../src/db/User.hx:19382 ../lang/master/tpl/member/view.mtt:4886 ../lang/master/tpl/amapadmin/rights.mtt:492
+msgid "Rights"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:3991
+msgid "All catalogs"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:4661
+msgid "Catalogs management"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:4816
+msgid "Vendor attributed rights"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:5661
+msgid "You cannot strip yourself of admin rights."
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:5830
+msgid "Rights removed"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:5899
+msgid "Rights created or modified"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:5986
+msgid "Give rights to a user"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:6042
+msgid "Modify the rights of ::user::"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:6471 ../src/controller/AmapAdmin.hx:6687 ../src/db/Place.hx:1273 ../lang/master/tpl/distribution/listByDateShort.mtt:434 ../lang/master/tpl/distribution/listByDate.mtt:586 ../lang/master/tpl/contractadmin/stocks.mtt:2055 ../lang/master/tpl/contractadmin/view.mtt:2013 ../lang/master/tpl/contractadmin/products.mtt:2174 ../lang/master/tpl/product/import.mtt:1865 ../lang/master/tpl/amapadmin/rights.mtt:465
+msgid "Name"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:6538 ../src/controller/AmapAdmin.hx:6757
+msgid "Rate"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:7095
+msgid "Rate updated"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:7140
+msgid "Edit VAT rates"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:7834
+msgid "Currency used by your group."
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:7976
+msgid "Currency symbol"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:8104
+msgid "3 digit ISO code"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:8424
+msgid "Currency updated"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:8910
+msgid "Authorized payment types"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:9207
+msgid "Make the check payable to"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:9343
+msgid "IBAN of your bank account for transfers"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:9514
+msgid "Allow money pots with negative balance"
+msgstr ""
+
+#: ../src/controller/AmapAdmin.hx:10629
+msgid "Payment options updated"
+msgstr ""
+
+#: ../src/controller/History.hx:545 ../src/controller/History.hx:1978 ../src/controller/History.hx:2529 ../src/controller/History.hx:3014
+msgid "You are not a member of this group"
+msgstr ""
+
+#: ../src/controller/Install.hx:621
+msgid "Your firstname"
+msgstr ""
+
+#: ../src/controller/Install.hx:701
+msgid "Your lastname"
+msgstr ""
+
+#: ../src/controller/Install.hx:1452
+msgid "Marketplace"
+msgstr ""
+
+#: ../src/controller/Install.hx:1515
+msgid "4 Place de Bretagne"
+msgstr ""
+
+#: ../src/controller/Install.hx:1587
+msgid "Nantes"
+msgstr ""
+
+#: ../src/controller/Install.hx:1675
+msgid "Harry Covert"
+msgstr ""
+
+#: ../src/controller/Install.hx:1888
+msgid "Vegetables Contract Example"
+msgstr ""
+
+#: ../src/controller/Install.hx:2245
+msgid "Big basket of vegetables"
+msgstr ""
+
+#: ../src/controller/Install.hx:2394
+msgid "Small basket of vegetables"
+msgstr ""
+
+#: ../src/controller/Install.hx:2602
+msgid ""
+"Group and user 'admin' created. Your email is 'admin@camap.tld' and your "
+"password is 'admin'"
+msgstr ""
+
+#: ../src/controller/Main.hx:1195
+msgid "The link \"::link::\" does not exists."
+msgstr ""
+
+#: ../src/controller/Contract.hx:976
+msgid ""
+"Before creating a record for the vendor you want to work with, let's search "
+"our database to check if he's not already referenced."
+msgstr ""
+
+#: ../src/controller/Contract.hx:1217
+msgid "Vendor or farm name"
+msgstr ""
+
+#: ../src/controller/Contract.hx:1517
+msgid "Profession"
+msgstr ""
+
+#: ../src/controller/Contract.hx:2867
+msgid "This supplier has been saved"
+msgstr ""
+
+#: ../src/controller/Contract.hx:2975 ../lang/master/tpl/contractadmin/defineVendor.mtt:1471
+msgid "Key-in a new vendor"
+msgstr ""
+
+#: ../src/controller/Contract.hx:4773
+msgid "New catalog created"
+msgstr ""
+
+#: ../src/controller/Contract.hx:5165
+msgid "This delivery has already taken place, you can no longer modify the order."
+msgstr ""
+
+#: ../src/controller/Contract.hx:5292
+msgid ""
+"<br/>As the manager of the catalog you can modify the order from this page: "
+"<a href='/contractAdmin'>Catalog management</a>"
+msgstr ""
+
+#: ../src/controller/Contract.hx:6642
+msgid "Error, could not find the order"
+msgstr ""
+
+#: ../src/controller/Contract.hx:7273
+msgid "Your order has been updated"
+msgstr ""
+
+#. kilogramms
+#: ../src/View.hx:3235 ../common/Formatting.hx:1051
+msgid "Kg."
+msgstr ""
+
+#. gramms
+#: ../src/View.hx:3273 ../common/Formatting.hx:1091
+msgid "g."
+msgstr ""
+
+#. unit of a product)
+#: ../src/View.hx:3325
+msgid "pieces"
+msgstr ""
+
+#. unit of a product)
+#: ../src/View.hx:3364 ../common/Formatting.hx:978 ../common/Formatting.hx:1126
+msgid "piece"
+msgstr ""
+
+#. liter
+#: ../src/View.hx:3413 ../common/Formatting.hx:1176
+msgid "L."
+msgstr ""
+
+#. centiliter
+#: ../src/View.hx:3451 ../common/Formatting.hx:1215
+msgid "cl."
+msgstr ""
+
+#. milliliter
+#: ../src/View.hx:3495
+msgid "ml."
+msgstr ""
+
+#: ../src/View.hx:3791
+msgid "Sunday"
+msgstr ""
+
+#: ../src/View.hx:3806
+msgid "Monday"
+msgstr ""
+
+#: ../src/View.hx:3821
+msgid "Tuesday"
+msgstr ""
+
+#: ../src/View.hx:3837
+msgid "Wednesday"
+msgstr ""
+
+#: ../src/View.hx:3855
+msgid "Thursday"
+msgstr ""
+
+#: ../src/View.hx:3872
+msgid "Friday"
+msgstr ""
+
+#: ../src/View.hx:3887
+msgid "Saturday"
+msgstr ""
+
+#: ../src/View.hx:3918
+msgid "January"
+msgstr ""
+
+#: ../src/View.hx:3934
+msgid "February"
+msgstr ""
+
+#: ../src/View.hx:3951
+msgid "March"
+msgstr ""
+
+#: ../src/View.hx:3965
+msgid "April"
+msgstr ""
+
+#: ../src/View.hx:3979
+msgid "May"
+msgstr ""
+
+#: ../src/View.hx:3991
+msgid "June"
+msgstr ""
+
+#: ../src/View.hx:4004
+msgid "July"
+msgstr ""
+
+#: ../src/View.hx:4017
+msgid "August"
+msgstr ""
+
+#: ../src/View.hx:4032
+msgid "September"
+msgstr ""
+
+#: ../src/View.hx:4050
+msgid "October"
+msgstr ""
+
+#: ../src/View.hx:4066
+msgid "November"
+msgstr ""
+
+#: ../src/View.hx:4083
+msgid "December"
+msgstr ""
+
+#: ../src/View.hx:5012
+msgid "no date set"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4066 ../src/db/Catalog.hx:13430 ../src/db/Product.hx:12110 ../lang/master/tpl/group/view.mtt:11543
+msgid "Description"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4103
+msgid "Email pro"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4142 ../src/db/Group.hx:11824
+msgid "Legal status"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4180 ../src/db/User.hx:18893 ../lang/master/tpl/member/payments.mtt:393 ../lang/master/tpl/contractadmin/view.mtt:2191
+msgid "Phone"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4214 ../src/db/User.hx:19118 ../src/db/Place.hx:1303
+msgid "Address 1"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4252 ../src/db/User.hx:19153 ../src/db/Place.hx:1338
+msgid "Address 2"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4289 ../src/db/User.hx:19187 ../src/db/Place.hx:1372
+msgid "Zip code"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4323 ../src/db/User.hx:19218 ../src/db/Place.hx:1403
+msgid "City"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4359
+msgid "Link text"
+msgstr ""
+
+#: ../src/db/Vendor.hx:4399
+msgid "Link URL"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:1743
+msgid "Generic error: "
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:1807
+msgid "Mailbox does not exist"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:1863
+msgid "Mailbox full or blocked"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:1914
+msgid "Message considered as spam"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:1969
+msgid "This user unsubscribed"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:2022
+msgid "Sender incorrect (Unsigned)"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:2156
+msgid "Sent"
+msgstr ""
+
+#: ../src/db/BufferedJsonMail.hx:2189
+msgid "Queued"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4217 ../src/db/UserGroup.hx:4761
+msgid "Administrator"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4259 ../src/db/UserGroup.hx:4805 ../lang/master/tpl/design.mtt:2136 ../lang/master/tpl/design.mtt:4208
+msgid "Messaging"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4298 ../src/db/UserGroup.hx:4847
+msgid "Members management"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4380 ../src/db/UserGroup.hx:4934
+msgid "Management of all catalogs"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4490 ../src/db/UserGroup.hx:5070
+msgid "Deleted contract"
+msgstr ""
+
+#: ../src/db/UserGroup.hx:4532 ../src/db/UserGroup.hx:5114
+msgid "::name:: catalog management"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13257
+msgid "Catalog name"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13340 ../lang/master/tpl/contractadmin/view.mtt:885
+msgid "First distribution date"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13474
+msgid "Number of required volunteers during a distribution"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13551 ../src/db/User.hx:19453 ../src/db/Group.hx:12112
+msgid "Options"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13592
+msgid "Fees percentage"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13640
+msgid "Fees label"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13678
+msgid "Contact"
+msgstr ""
+
+#: ../src/db/Catalog.hx:13712 ../lang/master/tpl/distribution/listByProductUser.mtt:827 ../lang/master/tpl/distribution/list.mtt:789 ../lang/master/tpl/contractadmin/view.mtt:1899
+msgid "Farmer"
+msgstr ""
+
+#: ../src/db/User.hx:2549 ../src/db/User.hx:19290
+msgid "Nationality"
+msgstr ""
+
+#: ../src/db/User.hx:2799 ../src/db/User.hx:19338
+msgid "Country of residence"
+msgstr ""
+
+#: ../src/db/User.hx:2996
+msgid "French"
+msgstr ""
+
+#: ../src/db/User.hx:3034
+msgid "Belgian"
+msgstr ""
+
+#: ../src/db/User.hx:3073
+msgid "Italian"
+msgstr ""
+
+#: ../src/db/User.hx:3112
+msgid "Spanish"
+msgstr ""
+
+#: ../src/db/User.hx:3151
+msgid "German"
+msgstr ""
+
+#: ../src/db/User.hx:3189
+msgid "Swiss"
+msgstr ""
+
+#: ../src/db/User.hx:3227
+msgid "Canadian"
+msgstr ""
+
+#: ../src/db/User.hx:18795
+msgid "First name"
+msgstr ""
+
+#: ../src/db/User.hx:18831
+msgid "Last name"
+msgstr ""
+
+#: ../src/db/User.hx:18864 ../lang/master/tpl/member/payments.mtt:474 ../lang/master/tpl/member/payments.mtt:597
+msgid "Email"
+msgstr ""
+
+#: ../src/db/User.hx:18925
+msgid "Partner first name"
+msgstr ""
+
+#: ../src/db/User.hx:18970
+msgid "Partner last name"
+msgstr ""
+
+#: ../src/db/User.hx:19011
+msgid "Partner email"
+msgstr ""
+
+#: ../src/db/User.hx:19048
+msgid "Partner phone"
+msgstr ""
+
+#: ../src/db/User.hx:19084
+msgid "Language"
+msgstr ""
+
+#: ../src/db/User.hx:19250
+msgid "Birth date"
+msgstr ""
+
+#: ../src/db/User.hx:19412
+msgid "Registration date"
+msgstr ""
+
+#: ../src/db/User.hx:19483
+msgid "Password"
+msgstr ""
+
+#: ../src/db/Place.hx:1464
+msgid "Latitude"
+msgstr ""
+
+#: ../src/db/Place.hx:1497
+msgid "Longitude"
+msgstr ""
+
+#: ../src/db/MultiDistrib.hx:8178 ../src/db/Distribution.hx:6276
+msgid "End hour"
+msgstr ""
+
+#: ../src/db/MultiDistrib.hx:8212 ../src/db/Distribution.hx:6310 ../src/db/DistributionCycle.hx:1868 ../lang/master/tpl/distribution/listByProductUser.mtt:498 ../lang/master/tpl/distribution/list.mtt:498
+msgid "Place"
+msgstr ""
+
+#: ../src/db/ProductDistributionStock.hx:1679
+msgid "Starting distribution"
+msgstr ""
+
+#: ../src/db/ProductDistributionStock.hx:1733
+msgid "Ending distribution"
+msgstr ""
+
+#: ../src/db/ProductDistributionStock.hx:1777 ../lang/master/tpl/contract/editVarOrders.mtt:586 ../lang/master/tpl/member/invoice.mtt:1465 ../lang/master/tpl/distribution/listByDateOnePage.mtt:503 ../lang/master/tpl/distribution/list.mtt:2356 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:532 ../lang/master/tpl/distribution/listByDateShort.mtt:528 ../lang/master/tpl/distribution/listByDate.mtt:680 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1637 ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1544 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2789 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:628 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:759 ../lang/master/tpl/contractadmin/stats.mtt:796 ../lang/master/tpl/contractadmin/orders.mtt:4102 ../lang/master/tpl/history/csaorders.mtt:748 ../lang/master/tpl/history/basket.mtt:391
+msgid "Product"
+msgstr ""
+
+#: ../src/db/ProductDistributionStock.hx:1822
+msgid "Stock per distribution"
+msgstr ""
+
+#: ../src/db/Distribution.hx:6347
+msgid "Distributor #1"
+msgstr ""
+
+#: ../src/db/Distribution.hx:6393
+msgid "Distributor #2"
+msgstr ""
+
+#: ../src/db/Distribution.hx:6439
+msgid "Distributor #3"
+msgstr ""
+
+#: ../src/db/Distribution.hx:6485
+msgid "Distributor #4"
+msgstr ""
+
+#: ../src/db/DistributionCycle.hx:1558
+msgid "Frequency"
+msgstr ""
+
+#: ../src/db/DistributionCycle.hx:1595
+msgid "Cycle start date"
+msgstr ""
+
+#: ../src/db/DistributionCycle.hx:1637
+msgid "Cycle end date"
+msgstr ""
+
+#: ../src/db/DistributionCycle.hx:1691
+msgid "Ouverture de commande (nbre de jours avant distribution)"
+msgstr ""
+
+#: ../src/db/DistributionCycle.hx:1787
+msgid "Fermeture de commande (nbre de jours avant distribution)"
+msgstr ""
+
+#: ../src/db/Basket.hx:5373
+msgid ""
+"You need to select manually the type of pending payments on the spot to be "
+"able to validate this distribution."
+msgstr ""
+
+#: ../src/db/Group.hx:11784
+msgid "Group name"
+msgstr ""
+
+#: ../src/db/Group.hx:11864
+msgid "Public page description"
+msgstr ""
+
+#: ../src/db/Group.hx:11914
+msgid "Homepage text"
+msgstr ""
+
+#: ../src/db/Group.hx:11956
+msgid "Text for distribution lists"
+msgstr ""
+
+#: ../src/db/Group.hx:12064
+msgid "Membership renewal date"
+msgstr ""
+
+#: ../src/db/Group.hx:12147
+msgid "Nouvelles fonctionnalités"
+msgstr ""
+
+#: ../src/db/Group.hx:12200
+msgid "Registration setting"
+msgstr ""
+
+#: ../src/db/Group.hx:12247 ../lang/master/tpl/amap/default.mtt:853
+msgid "Main contact"
+msgstr ""
+
+#: ../src/db/Group.hx:12296
+msgid "Legal representative"
+msgstr ""
+
+#: ../src/db/Product.hx:12003
+msgid "Product name"
+msgstr ""
+
+#: ../src/db/Product.hx:12041
+msgid "Product ID"
+msgstr ""
+
+#: ../src/db/Product.hx:12078 ../lang/master/tpl/contractadmin/products.mtt:2345 ../lang/master/tpl/product/import.mtt:1894
+msgid "Price"
+msgstr ""
+
+#: ../src/db/Product.hx:12148 ../lang/master/tpl/contractadmin/products.mtt:2314
+msgid "Stock"
+msgstr ""
+
+#: ../src/db/Product.hx:12183
+msgid "Base unit"
+msgstr ""
+
+#: ../src/db/Product.hx:12217 ../lang/master/tpl/contract/editVarOrders.mtt:735 ../lang/master/tpl/contractadmin/stats.mtt:764
+msgid "Quantity"
+msgstr ""
+
+#: ../src/db/Product.hx:12259
+msgid "Allow fractional quantities"
+msgstr ""
+
+#: ../src/db/Product.hx:12317
+msgid "Available"
+msgstr ""
+
+#: ../src/db/Product.hx:12358 ../lang/master/tpl/shop/productInfo.mtt:1236
+msgid "Organic agriculture"
+msgstr ""
+
+#: ../src/db/Product.hx:12406
+msgid "VAT Rate"
+msgstr ""
+
+#: ../src/db/Product.hx:12450
+msgid "Variable price based on weight"
+msgstr ""
+
+#: ../src/db/Product.hx:12515
+msgid "Multi-weighing"
+msgstr ""
+
+#: ../src/db/Product.hx:12589 ../lang/master/tpl/contractadmin/stocks.mtt:2123 ../lang/master/tpl/contractadmin/products.mtt:2237
+msgid "Stock tracking"
+msgstr ""
+
+#: ../src/db/Product.hx:12644 ../src/service/ProductService.hx:4110
+msgid "Stock per distribution configuration"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:1540
+msgid "You need to first select the volunteer roles for this distribution."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:3022
+msgid "A volunteer can't be assigned to multiple roles for the same distribution!"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:3443
+msgid "This role is already filled by a volunteer!"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:3877
+msgid "Missing distribution or role"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:5744
+msgid "A role has been left for ::date:: distribution"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:6207
+msgid "This user is not assigned to this role!"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:6295
+msgid "Missing distribution or role in the url!"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:7485
+msgid "Duty period"
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:7837
+msgid ""
+"The number of days before the volunteers can join a duty period needs to "
+"be greater than 6 days."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:8003
+msgid ""
+"The number of days before the volunteers can join a duty period needs to "
+"be lower than 366 days."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:8196
+msgid ""
+"The number of days before the duty periods to send the instructions mail "
+"to all the volunteers needs to be greater than 1 day."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:8391
+msgid ""
+"The number of days before the duty periods to send the instructions mail "
+"to all the volunteers needs to be lower than 15 days."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:8613
+msgid ""
+"The number of days before the duty periods to send the vacant roles mail "
+"to all members needs to be greater than 1 day."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:8801
+msgid ""
+"The number of days before the duty periods to send the instructions mail "
+"to all members needs to be lower than 15 days."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:9039
+msgid ""
+"The number of days before hiding a volunteer role in a catalog needs to be "
+"positive."
+msgstr ""
+
+#: ../src/service/VolunteerService.hx:9193
+msgid ""
+"The number of days before hiding a volunteer role in a catalog needs to be "
+"at most 255 days."
+msgstr ""
+
+#: ../src/service/PaymentService.hx:3363
+msgid "Order for ::date::"
+msgstr ""
+
+#: ../src/service/PaymentService.hx:4353
+msgid "deliveries"
+msgstr ""
+
+#: ../src/service/ProductService.hx:7896
+msgid "Please fill the field \"stock\" or disable stockTracking."
+msgstr ""
+
+#: ../src/service/ProductService.hx:8336
+msgid ""
+"Stock can't be less than ::minStock:: for ::product:: on distribution ::ddate:: "
+"because of existing orders."
+msgstr ""
+
+#: ../src/service/UserService.hx:420
+msgid "Invalid email address"
+msgstr ""
+
+#: ../src/service/CatalogService.hx:4595
+msgid "Vendor"
+msgstr ""
+
+#: ../src/service/CatalogService.hx:8503
+msgid "If you would like to add fees to the order, define a rate (%) and a label."
+msgstr ""
+
+#: ../src/service/CatalogService.hx:8790
+msgid ""
+"Warning about management of stock. Please fill the field \"stock\" for all "
+"your products"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:437
+msgid "This distribution has no date."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:836
+msgid ""
+"This distribution should have an order opening date and an order closing "
+"date."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:1212
+msgid "The orders end date must be set after the orders start date"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:3539
+msgid ""
+"There is already a distribution at this place overlapping with the time range "
+"you've selected."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:3866
+msgid "The date of the delivery must be prior to the end of the catalog (::contractEndDate::)"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:4087
+msgid "The date of the delivery must be after the begining of the catalog (::contractBeginDate::)"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:4556
+msgid "The orders end date must be set after the orders start date !"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:9551
+msgid "This vendor is already participating to this distribution"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:9801
+msgid ""
+"You can't participate to this distribution because no order start date has "
+"been defined. <a href='::url::' target='_blank'>Please update the general "
+"distribution first</a>."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:12185
+msgid "The distribution date is different from the date of the general distribution."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:12590
+msgid "The distribution place is different from the place of the general distribution."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:14444
+msgid "The new distribution date is not between the catalog start and end date."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:15132
+msgid ""
+"Une souscription de cette distribution est absent à la date de cette nouvelle "
+"distribution. Impossible de réaliser l'opération car cela modifierait l'engagement."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:20110
+msgid "Deletion not possible: orders are recorded for ::vendorName:: on ::date::."
+msgstr ""
+
+#: ../src/service/DistributionService.hx:21630
+msgid "daysBeforeOrderEnd or daysBeforeOrderStart is null"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:22672
+msgid "this distributionCycle has not been recorded"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:26130
+msgid "The date of the delivery must be prior to the end of the contract (::contractEndDate::)"
+msgstr ""
+
+#: ../src/service/DistributionService.hx:26361
+msgid "The date of the delivery must be after the begining of the contract (::contractBeginDate::)"
+msgstr ""
+
+#: ../src/service/ReportService.hx:447
+msgid "Delivery ::contractName:: of the "
+msgstr ""
+
+#: ../src/service/OrderService.hx:1222
+msgid "Error : product \"::product::\" quantity should be integer"
+msgstr ""
+
+#: ../src/service/OrderService.hx:1484
+msgid "multi-weighing products should be ordered only with integer quantities"
+msgstr ""
+
+#: ../src/service/OrderService.hx:10339
+msgid "This order has already been deleted."
+msgstr ""
+
+#: ../src/service/OrderService.hx:10906
+msgid "Deletion not possible: quantity is not zero."
+msgstr ""
+
+#: ../src/service/OrderService.hx:12146 ../lang/master/tpl/home.mtt:4847 ../lang/master/tpl/home.mtt:7428 ../lang/master/tpl/distribution/listByDateOnePage.mtt:2310 ../lang/master/tpl/distribution/list.mtt:2668 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:2773 ../lang/master/tpl/distribution/listByDateShort.mtt:1767 ../lang/master/tpl/distribution/listByDate.mtt:1967 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:2197 ../lang/master/tpl/contractadmin/ordersByDate.mtt:3308 ../lang/master/tpl/contractadmin/orders.mtt:4877
+msgid "Canceled"
+msgstr ""
+
+#: ../src/service/WaitingListService.hx:494
+msgid "<p><b>::name::</b> suscribed to the waiting list of <b>::group::</b> on ::date::</p>"
+msgstr ""
+
+#: ../src/service/WaitingListService.hx:734
+msgid "<p>He/she left this message :<br/>\"::message::\"</p>"
+msgstr ""
+
+#: ../src/service/WaitingListService.hx:1275
+msgid "You are already in the waiting list of this group"
+msgstr ""
+
+#: ../src/service/WaitingListService.hx:1683
+msgid "You should be logged in."
+msgstr ""
+
+#: ../src/service/WaitingListService.hx:1848
+msgid "You are not in the waiting list of this group"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:93
+msgid "Modify the order delivered on ::date::"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:184
+msgid ""
+"You can modify here an existing order. If you would like to remove a product, "
+"just key-in the quantity 0.<br/>You may not be able to modify all elements "
+"as the order could be closed for some suppliers"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:617 ../lang/master/tpl/distribution/listByDateOnePage.mtt:531 ../lang/master/tpl/distribution/list.mtt:2388 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:560 ../lang/master/tpl/distribution/listByDate.mtt:711 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1762 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2914
+msgid "U.P."
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:645 ../lang/master/tpl/distribution/list.mtt:2417 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1795 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2947 ../lang/master/tpl/history/csaorders.mtt:980 ../lang/master/tpl/history/basket.mtt:591
+msgid "Sub-total"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:678 ../lang/master/tpl/distribution/listByDateOnePage.mtt:556 ../lang/master/tpl/distribution/list.mtt:2451 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:585 ../lang/master/tpl/distribution/listByDate.mtt:739 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1834 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2981 ../lang/master/tpl/contractadmin/orders.mtt:4365 ../lang/master/tpl/history/csaorders.mtt:1032 ../lang/master/tpl/history/basket.mtt:627
+msgid "Fees"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:706 ../lang/master/tpl/distribution/listByDateOnePage.mtt:581 ../lang/master/tpl/distribution/list.mtt:2480 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:610 ../lang/master/tpl/distribution/listByDate.mtt:767 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1902 ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1646 ../lang/master/tpl/contractadmin/ordersByProductList.mtt:2161 ../lang/master/tpl/contractadmin/ordersByDate.mtt:3010 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:733 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:1536 ../lang/master/tpl/contractadmin/orders.mtt:4410 ../lang/master/tpl/contractadmin/orders.mtt:7360 ../lang/master/tpl/history/csaorders.mtt:1079 ../lang/master/tpl/history/basket.mtt:658
+msgid "Total"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:1543
+msgid "Order closed or already paid"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:1724 ../lang/master/tpl/distribution/listByDateOnePage.mtt:3205 ../lang/master/tpl/distribution/list.mtt:3624 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:3720 ../lang/master/tpl/distribution/listByDate.mtt:2795
+msgid "TOTAL"
+msgstr ""
+
+#: ../lang/master/tpl/contract/editVarOrders.mtt:1893
+msgid "Update the order"
+msgstr ""
+
+#: ../lang/master/tpl/design.mtt:1672 ../lang/master/tpl/design.mtt:3211 ../lang/master/tpl/contractadmin/default.mtt:3015
+msgid "Farmers"
+msgstr ""
+
+#: ../lang/master/tpl/design.mtt:1783 ../lang/master/tpl/design.mtt:3511
+msgid "Members"
+msgstr ""
+
+#: ../lang/master/tpl/design.mtt:1904 ../lang/master/tpl/design.mtt:3751 ../lang/master/tpl/distribution/default.mtt:48 ../lang/master/tpl/contractadmin/design.mtt:1464
+msgid "Distributions"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:6272 ../lang/master/tpl/distribution/volunteersParticipation.mtt:1681 ../lang/master/tpl/macros.mtt:13011 ../lang/master/tpl/place/view.mtt:648 ../lang/master/tpl/vendor/addimage.mtt:327
+msgid "Back"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:6578
+msgid "Next Delivery on ::date::"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:7646
+msgid "Go to my account"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:7777
+msgid ""
+"Contact the person in charge in order to subscribe to this group and get "
+"to know membership conditions."
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:8078
+msgid "Membership request"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:8153
+msgid ""
+"This group accepts subscriptions on waiting list. A coordinator will contact "
+"you."
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:8290 ../lang/master/tpl/user/choose.mtt:2054
+msgid "Request sent on ::date::"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:8495 ../lang/master/tpl/user/choose.mtt:2243
+msgid "Cancel"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:8807 ../lang/master/tpl/group/view.mtt:8991
+msgid "Subscription on waiting list"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:9350
+msgid "Free subscription"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:9589
+msgid "This group is full and do not accept any more subscription."
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:9722
+msgid "Already member? Log in:"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:10031 ../lang/master/tpl/macros.mtt:2230
+msgid "Log in"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:11865
+msgid "Next deliveries"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:12226
+msgid "Documents"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:12589
+msgid "Suppliers and products"
+msgstr ""
+
+#: ../lang/master/tpl/group/view.mtt:14625
+msgid "Non-complete extract of available products:"
+msgstr ""
+
+#: ../lang/master/tpl/mail/forgottenPassword.mtt:41 ../lang/master/tpl/mail/newPasswordConfirmed.mtt:41 ../lang/master/tpl/user/choose.mtt:285
+msgid "Hello"
+msgstr ""
+
+#: ../lang/master/tpl/mail/forgottenPassword.mtt:86
+msgid "You asked to modify your password,"
+msgstr ""
+
+#: ../lang/master/tpl/mail/forgottenPassword.mtt:165
+msgid "Click here to perform this operation"
+msgstr ""
+
+#: ../lang/master/tpl/mail/forgottenPassword.mtt:227
+msgid "Be careful, this link is valid only 24 hours for security reasons."
+msgstr ""
+
+#: ../lang/master/tpl/mail/volunteerUnsuscribed.mtt:4
+msgid "<b>::fullname::</b> has left the role <b>::role::</b>."
+msgstr ""
+
+#: ../lang/master/tpl/mail/volunteerUnsuscribed.mtt:219
+msgid "This role needs to be assigned to another person."
+msgstr ""
+
+#: ../lang/master/tpl/mail/newPasswordConfirmed.mtt:87
+msgid "A new password has been defined for ::site::"
+msgstr ""
+
+#: ../lang/master/tpl/mail/newPasswordConfirmed.mtt:174
+msgid "You can use the following emails to log into your account : <b>::emails::</b>"
+msgstr ""
+
+#: ../lang/master/tpl/shop/productInfo.mtt:292
+msgid "incl. VAT"
+msgstr ""
+
+#: ../lang/master/tpl/shop/productInfo.mtt:446
+msgid "including ::vat::% of VAT"
+msgstr ""
+
+#: ../lang/master/tpl/shop/productInfo.mtt:593
+msgid "included"
+msgstr ""
+
+#. product has a variable weight
+#: ../lang/master/tpl/shop/productInfo.mtt:876
+msgid "about ::qt:: ::unit::"
+msgstr ""
+
+#: ../lang/master/tpl/shop/productInfo.mtt:1359
+msgid "Variable price depending on weight"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:53 ../lang/master/tpl/member/payments.mtt:52
+msgid "Contact informations"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:183 ../lang/master/tpl/member/payments.mtt:182 ../lang/master/tpl/admin/user/search.mtt:295 ../lang/master/tpl/distribution/listByProductUser.mtt:1791 ../lang/master/tpl/distribution/volunteersParticipation.mtt:1263 ../lang/master/tpl/macros.mtt:1287 ../lang/master/tpl/contractadmin/subscriptionpayments.mtt:121
+msgid "et"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:409
+msgid "Téléphone"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:497 ../lang/master/tpl/member/view.mtt:625
+msgid "E-mail"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:739 ../lang/master/tpl/member/payments.mtt:1196 ../lang/master/tpl/history/default.mtt:1561
+msgid "Balance"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:1398 ../lang/master/tpl/history/default.mtt:2239
+msgid "Payments details"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2041
+msgid "Last login"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2146
+msgid "This member never logged in"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2213
+msgid "Registred since"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2414
+msgid "This member has not set a password"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2519 ../lang/master/tpl/contractadmin/roles.mtt:368 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2632 ../lang/master/tpl/contractadmin/subscriptionadmin/default.mtt:6636 ../lang/master/tpl/contractadmin/view.mtt:1111 ../lang/master/tpl/contractadmin/documents.mtt:3248 ../lang/master/tpl/contractadmin/documents.mtt:3594 ../lang/master/tpl/contractadmin/orders.mtt:3915 ../lang/master/tpl/contractadmin/subscriptionpayments.mtt:1954 ../lang/master/tpl/contractadmin/products.mtt:4815 ../lang/master/tpl/amapadmin/places.mtt:386 ../lang/master/tpl/amapadmin/volunteers/default.mtt:566 ../lang/master/tpl/amap/default.mtt:774
+msgid "Edit"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2577
+msgid "Remove from group"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2725
+msgid "Put on waiting list"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:2870
+msgid "Log in as this member"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:5403 ../lang/master/tpl/history/default.mtt:1218
+msgid "Membership up to date"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:5450 ../lang/master/tpl/history/default.mtt:1264
+msgid "Membership to renew"
+msgstr ""
+
+#. full sentence : Membership up to date for the period 2017-2018
+#: ../lang/master/tpl/member/view.mtt:5493 ../lang/master/tpl/history/default.mtt:1305
+msgid "for the period"
+msgstr ""
+
+#: ../lang/master/tpl/member/view.mtt:5800
+msgid "Manage membership fees"
+msgstr ""
+
+#: ../lang/master/tpl/member/payments.mtt:841 ../lang/master/tpl/contractadmin/subscriptionadmin/default.mtt:7600
+msgid "Payments"
+msgstr ""
+
+#. short version for quantity
+#: ../lang/master/tpl/member/invoice.mtt:1391 ../lang/master/tpl/distribution/listByDateOnePage.mtt:479 ../lang/master/tpl/distribution/list.mtt:2300 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:508 ../lang/master/tpl/distribution/listByDateShort.mtt:501 ../lang/master/tpl/distribution/listByDate.mtt:653 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1581 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2733 ../lang/master/tpl/contractadmin/orders.mtt:4058 ../lang/master/tpl/history/csaorders.mtt:674 ../lang/master/tpl/history/basket.mtt:333
+msgid "Qty"
+msgstr ""
+
+#: ../lang/master/tpl/member/balance.mtt:52
+msgid "Balance of members"
+msgstr ""
+
+#: ../lang/master/tpl/member/balance.mtt:496
+msgid "Rafraîchir les soldes"
+msgstr ""
+
+#: ../lang/master/tpl/member/balance.mtt:594
+msgid "Balanced"
+msgstr ""
+
+#: ../lang/master/tpl/member/balance.mtt:944
+msgid "In debt"
+msgstr ""
+
+#: ../lang/master/tpl/member/balance.mtt:1291
+msgid "In credit"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:1942 ../lang/master/tpl/home.mtt:12359 ../lang/master/tpl/distribution/default.mtt:837
+msgid "Duty periods calendar"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:2164
+msgid "Open orders"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:2872
+msgid "There is no planned order currently."
+msgstr ""
+
+#. Delivery from 18:00 to 19:30
+#: ../lang/master/tpl/home.mtt:3773 ../lang/master/tpl/distribution/default.mtt:2572
+msgid "Delivery from ::start:: to ::end::"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:5215
+msgid "alternated with ::mate::"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:5379 ../lang/master/tpl/home.mtt:5575
+msgid "It's your turn"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:5440 ../lang/master/tpl/home.mtt:5636
+msgid "It's his/her turn"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:6004 ../lang/master/tpl/home.mtt:7759 ../lang/master/tpl/contractadmin/distributions.mtt:2630
+msgid "Distribution list"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:8350
+msgid "Please be aware that you or your spouse is a volunteer for the role:"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:8667
+msgid "Duty period details"
+msgstr ""
+
+#: ../lang/master/tpl/home.mtt:8977
+msgid "We need <b>::rolesNum::</b> volunteer(s) for the following roles:"
+msgstr ""
+
+#: ../lang/master/tpl/admin/group/view.mtt:2361 ../lang/master/tpl/macros.mtt:3405
+msgid "Delete ?"
+msgstr ""
+
+#: ../lang/master/tpl/admin/emails.mtt:101
+msgid "Emails are temporarily stored in a buffer, waiting to be sent by the cron"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByProductUser.mtt:76 ../lang/master/tpl/distribution/listByDateOnePage.mtt:76 ../lang/master/tpl/distribution/list.mtt:76 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:76 ../lang/master/tpl/distribution/listByDateShort.mtt:76 ../lang/master/tpl/distribution/listByDate.mtt:76 ../lang/master/tpl/contractadmin/ordersByDate.mtt:703 ../lang/master/tpl/contractadmin/orders.mtt:1783
+msgid "Attendance sheet"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByProductUser.mtt:228 ../lang/master/tpl/distribution/list.mtt:228
+msgid "Distribution of the ::date::, from ::from:: to ::to::"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByProductUser.mtt:664 ../lang/master/tpl/distribution/list.mtt:684
+msgid "Contact in charge of the catalog"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByProductUser.mtt:964
+msgid "Members on duty"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByProductUser.mtt:2438 ../lang/master/tpl/distribution/listByDateOnePage.mtt:3423 ../lang/master/tpl/distribution/list.mtt:4066 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:3938 ../lang/master/tpl/distribution/listByDateShort.mtt:2163 ../lang/master/tpl/distribution/listByDate.mtt:4657
+msgid "Push on \"Control + P\" to print this page."
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateOnePage.mtt:358 ../lang/master/tpl/distribution/listByDateOnePage.mtt:1880 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:358 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:1921 ../lang/master/tpl/contractadmin/orders.mtt:634
+msgid "Delivery of the"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateOnePage.mtt:610 ../lang/master/tpl/distribution/list.mtt:2510 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:639 ../lang/master/tpl/distribution/listByDateShort.mtt:559 ../lang/master/tpl/distribution/listByDate.mtt:796
+msgid "Signature"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateOnePage.mtt:1088 ../lang/master/tpl/distribution/listByDate.mtt:1193 ../lang/master/tpl/contractadmin/ordersByDate.mtt:1972
+msgid "Num"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateOnePage.mtt:1521 ../lang/master/tpl/distribution/list.mtt:2017 ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:1562 ../lang/master/tpl/distribution/listByDateShort.mtt:1117 ../lang/master/tpl/distribution/listByDate.mtt:1318 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2191
+msgid "alternately with"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/list.mtt:935 ../lang/master/tpl/distribution/listByDate.mtt:311
+msgid "Volunteers on duty"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/list.mtt:1127
+msgid "Instructions"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/list.mtt:2328 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1609 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2761
+msgid "Ref"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/list.mtt:3903
+msgid "Total order:"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateOnePageContract.mtt:479 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1548
+msgid "Contract"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDateShort.mtt:462 ../lang/master/tpl/distribution/listByDate.mtt:614
+msgid "Contact details"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/volunteersParticipation.mtt:89
+msgid "Duty periods participation"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/volunteersParticipation.mtt:748
+msgid "Duty periods done / to do"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:680 ../lang/master/tpl/distribution/default.mtt:6379 ../lang/master/tpl/contractadmin/design.mtt:844 ../lang/master/tpl/amapadmin/volunteers/default.mtt:37
+msgid "Duty periods"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:979
+msgid "Duty periods participations"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:2752
+msgid "Orders opening"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:2852
+msgid "Orders closing"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:4292
+msgid "Orders not yet open"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:4465
+msgid "Orders open"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:4653
+msgid "Orders closed"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:4984
+msgid "Distribution done"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:5530
+msgid "Vendors"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:6678 ../lang/master/tpl/contractadmin/roles.mtt:43 ../lang/master/tpl/amapadmin/volunteers/default.mtt:69
+msgid "Volunteer roles"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:6838
+msgid "Registred volunteers"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:7057 ../lang/master/tpl/distribution/default.mtt:7509 ../lang/master/tpl/contractadmin/distributions.mtt:1624 ../lang/master/tpl/contractadmin/design.mtt:2321 ../lang/master/tpl/contractadmin/orders.mtt:584 ../lang/master/tpl/contractadmin/selectDistrib.mtt:275 ../lang/master/tpl/contractadmin/contract.mtt:305
+msgid "Orders"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:8507 ../lang/master/tpl/distribution/default.mtt:10398 ../lang/master/tpl/contractadmin/distributions.mtt:1916
+msgid "Dates"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:9627
+msgid "Order start date is different from general distribution"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:9979
+msgid "Order end date is different from general distribution"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11314 ../lang/master/tpl/contractadmin/distributions.mtt:3036 ../lang/master/tpl/contractadmin/distributions.mtt:3582
+msgid "Distribution cycle"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11465 ../lang/master/tpl/contractadmin/distributions.mtt:3181
+msgid "Weekly"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11496 ../lang/master/tpl/contractadmin/distributions.mtt:3211
+msgid "Monthly"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11528 ../lang/master/tpl/contractadmin/distributions.mtt:3242
+msgid "Every 2 weeks"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11566 ../lang/master/tpl/contractadmin/distributions.mtt:3279
+msgid "Every 3 weeks"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/default.mtt:11902 ../lang/master/tpl/contractadmin/roles.mtt:431 ../lang/master/tpl/contractadmin/subscriptionadmin/default.mtt:8129 ../lang/master/tpl/contractadmin/documents.mtt:3416 ../lang/master/tpl/contractadmin/documents.mtt:3743 ../lang/master/tpl/contractadmin/orders.mtt:7211 ../lang/master/tpl/contractadmin/media.mtt:2845 ../lang/master/tpl/amapadmin/volunteers/default.mtt:636
+msgid "Delete"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDate.mtt:3117
+msgid "Balance of the member:"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDate.mtt:4167
+msgid "To be paid"
+msgstr ""
+
+#: ../lang/master/tpl/distribution/listByDate.mtt:4293
+msgid "Pay back"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:682 ../lang/master/tpl/neoPublic.mtt:723
+msgid "Home"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:1809
+msgid "My account"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:1934
+msgid "Vendor Dashboard"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:2037
+msgid "Log out"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:2340 ../lang/master/tpl/user/login.mtt:562
+msgid "Look for another group"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:2644 ../lang/master/tpl/macros.mtt:2674
+msgid "Previous"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:2767 ../lang/master/tpl/macros.mtt:2793
+msgid "Next"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:3688 ../lang/master/tpl/contractadmin/selectDistrib.mtt:1246
+msgid "Excel/CSV Export"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:9297
+msgid "THIS MORNING"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:9396
+msgid "AFTERNOON"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:9441
+msgid "THIS EVENING"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:10632
+msgid "No contact"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:11039
+msgid "Order"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:11137
+msgid "CSA&nbsp;contract"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:11222
+msgid "Payment"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:11817
+msgid "Check to be given at the collection of products"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:11954
+msgid "Cash to be given at the collection of products"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:12094
+msgid "This transfer must be validated by a coordinator"
+msgstr ""
+
+#: ../lang/master/tpl/macros.mtt:12239
+msgid "You need to pay on the spot at the collection of products"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:114
+msgid "Orders from the"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:155 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:137
+msgid "to"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:417 ../lang/master/tpl/contractadmin/ordersByDate.mtt:530
+msgid "CSV Export"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:578 ../lang/master/tpl/contractadmin/ordersByDate.mtt:1238
+msgid "Totals per supplier"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:705 ../lang/master/tpl/contractadmin/ordersByDate.mtt:1043
+msgid "Sub-totals per catalog"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1731 ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1604 ../lang/master/tpl/contractadmin/ordersByDate.mtt:2883 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:821
+msgid "Unit price incl. VAT"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:1932 ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:3274
+msgid "Paid"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:3345
+msgid "Not paid"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:4045 ../lang/master/tpl/contractadmin/ordersByDate.mtt:4814
+msgid "Total member"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByTimeFrame.mtt:4379 ../lang/master/tpl/contractadmin/ordersByDate.mtt:5132
+msgid "Total of all orders:"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stocks.mtt:1346 ../lang/master/tpl/contractadmin/design.mtt:1261
+msgid "Stocks"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stocks.mtt:3114 ../lang/master/tpl/contractadmin/products.mtt:3327
+msgid "Global"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stocks.mtt:3202 ../lang/master/tpl/contractadmin/products.mtt:3417
+msgid "PerDistribution"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/roles.mtt:82 ../lang/master/tpl/amapadmin/volunteers/default.mtt:108
+msgid "Here you can define volunteers roles."
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/roles.mtt:188 ../lang/master/tpl/amapadmin/volunteers/default.mtt:214
+msgid "Volunteer Role"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/roles.mtt:575 ../lang/master/tpl/amapadmin/volunteers/default.mtt:770
+msgid "Add a role"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/distributions.mtt:1306
+msgid "Participate"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/distributions.mtt:3409 ../lang/master/tpl/contractadmin/subscriptionpayments.mtt:2018 ../lang/master/tpl/contractadmin/products.mtt:5193 ../lang/master/tpl/amapadmin/places.mtt:487
+msgid "Del."
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/distributions.mtt:3510
+msgid "One time distribution"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/design.mtt:525 ../lang/master/tpl/contractadmin/view.mtt:44
+msgid "Summary"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/design.mtt:658
+msgid "Edit catalog"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/design.mtt:1041 ../lang/master/tpl/contractadmin/view.mtt:2430 ../lang/master/tpl/contractadmin/contract.mtt:146 ../lang/master/tpl/contractadmin/products.mtt:120
+msgid "Products"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/design.mtt:2456
+msgid "Stats"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/adddocument.mtt:1326 ../lang/master/tpl/contractadmin/addmedia.mtt:1044
+msgid "Send"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1100 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:45
+msgid "Summary table per product"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1142 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:255
+msgid ""
+"Be careful, if the price of the product was modified during the sale, every "
+"order of a member is taken into account with the price as it was at the time "
+"of the creation of the order"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1479 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:561
+msgid "Weight/Vol."
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1512 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:595 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:726
+msgid "Quantities"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:1573 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:658 ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:789
+msgid "Reference"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProductList.mtt:2274
+msgid "Push \"Control + P\" to print this page."
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/defineVendor.mtt:223
+msgid "We found these vendors in our database :"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/defineVendor.mtt:1061
+msgid "We could not find any vendor matching your search"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/defineVendor.mtt:1292
+msgid "if you have not found your vendor, enter a new record"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByDate.mtt:261
+msgid "Validated"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByDate.mtt:297
+msgid "Not validated"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByDate.mtt:873
+msgid "Totals per member"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByDate.mtt:2701
+msgid "Catalog"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProduct.mtt:173
+msgid "Delivery of the <b>::date::</b>"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProduct.mtt:690
+msgid "Unit Price incl. VAT"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/ordersByProduct.mtt:1604 ../lang/master/tpl/contractadmin/ordersByProduct.mtt:1824 ../lang/master/tpl/contractadmin/selectDistrib.mtt:2015
+msgid "Order form"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:83
+msgid "Global view of orders - from"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:864
+msgid "Total HT"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/vendorsByTimeFrame.mtt:895
+msgid "Total TTC"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/subscriptionadmin/editsubscription.mtt:3109
+msgid "Reverse the alternation"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/masspayments.mtt:941
+msgid ""
+"Click in the amount field to prefill the amount with the member's outstanding "
+"balance or"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/masspayments.mtt:1113
+msgid "Prefill all amounts"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/view.mtt:1172
+msgid "Duplicate"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:102
+msgid "Seniority of subscribers"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:203
+msgid "Sharing between orders"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:294
+msgid "Seniority of subscribers of ::contract::"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:439
+msgid "Number"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:469
+msgid "Year"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:664
+msgid "Sharing between orders of"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:827
+msgid "Total price"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:862
+msgid "% of orders"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/stats.mtt:1169
+msgid "products"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:1207
+msgid "New order"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:1475
+msgid "Summary by products"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:2049 ../lang/master/tpl/contractadmin/selectDistrib.mtt:1904
+msgid "By Product-User"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:2318
+msgid "Set weights after weighing"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:2393
+msgid "Stop editing weights"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:2495
+msgid ""
+"Be careful, there are <b>::disabledProducts::</b> order(s) containing <b>disabled "
+"products</b>."
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:4009
+msgid "Prod. ID"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:4212
+msgid "Unit price including taxes"
+msgstr ""
+
+#. price per unit
+#: ../lang/master/tpl/contractadmin/orders.mtt:4249 ../lang/master/tpl/history/csaorders.mtt:897 ../lang/master/tpl/history/basket.mtt:524
+msgid "U.P"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/orders.mtt:7009
+msgid "Do you really want to delete this order row for the product \"::productName::\"?"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/selectDistrib.mtt:187
+msgid "Batch order entry"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/selectDistrib.mtt:438
+msgid "Location"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/selectDistrib.mtt:2262
+msgid "Click here to manage deliveries"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/selectDistrib.mtt:2431
+msgid "Old orders"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/contract.mtt:228 ../lang/master/tpl/contractadmin/contract.mtt:849
+msgid "Deliveries"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/default.mtt:149
+msgid "Old catalogs"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/default.mtt:1755
+msgid "Manage"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/default.mtt:2565
+msgid "Global orders view"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/default.mtt:2785
+msgid "Same day"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/default.mtt:2873
+msgid "Timeframe"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:156
+msgid "New product"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:378
+msgid "Import from Excel/CSV"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:687
+msgid "Check all"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:817
+msgid "Enable"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:943
+msgid "Disable"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:1144 ../lang/master/tpl/contractadmin/products.mtt:1497
+msgid "You need to select at least one product to perform this action"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:4612
+msgid "See stocks"
+msgstr ""
+
+#: ../lang/master/tpl/contractadmin/products.mtt:5140
+msgid "Picture"
+msgstr ""
+
+#: ../lang/master/tpl/user/choose.mtt:1242
+msgid "You don't belong to any group yet"
+msgstr ""
+
+#: ../lang/master/tpl/user/choose.mtt:1582
+msgid "Find other groups near me"
+msgstr ""
+
+#: ../lang/master/tpl/user/choose.mtt:1863
+msgid "Subscriptions on waiting list"
+msgstr ""
+
+#: ../lang/master/tpl/user/forgottenPassword.mtt:214
+msgid ""
+"If you have forgotten your password or if you would like to change it, please "
+"key-in below your e-mail address:"
+msgstr ""
+
+#: ../lang/master/tpl/user/forgottenPassword.mtt:429
+msgid "An e-mail was sent to you to allow you changing your password."
+msgstr ""
+
+#: ../lang/master/tpl/user/forgottenPassword.mtt:546
+msgid "Key-in your new password:"
+msgstr ""
+
+#: ../lang/master/tpl/user/forgottenPassword.mtt:668
+msgid "Congratulations, your password have been modified!"
+msgstr ""
+
+#: ../lang/master/tpl/user/forgottenPassword.mtt:798
+msgid "Log in with your new password"
+msgstr ""
+
+#: ../lang/master/tpl/user/default.mtt:67
+msgid "Password forgotten"
+msgstr ""
+
+#: ../lang/master/tpl/user/default.mtt:130
+msgid "Connection"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:74
+msgid "Import products"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:342
+msgid "Import"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:929
+msgid "Warning"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:971
+msgid ""
+"Before validating the import, please check if the table above is correctly "
+"filled.<br/>If data are not in line or not corresponding to the right column, "
+"it means that your CSV file is not correct."
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:1343
+msgid "Import these products in the database"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:1459
+msgid "Ouch!"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:1487
+msgid "It seems that there is no data to import."
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:1702
+msgid "Products already available in the database"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2189
+msgid "Congratulations! You have imported ::num:: products in your database"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2322
+msgid ""
+"You did not import anything in your database because your file was empty "
+"or contained products already present in the database."
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2527
+msgid "Back to the management of products"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2629
+msgid "Help"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2650
+msgid ""
+"This page will allow you to import a large number of products in your database "
+"from an Excel file."
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2784
+msgid "To start, <a href=\"/produits.xls\">Download this demo file</a>"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2873
+msgid ""
+"Fill correctly this file, or modify your existing file to respect strictly "
+"the order of columns"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:2994
+msgid ""
+"When your file is ready, click on\"Save as\" in your Excel sheet and choose "
+"the format CSV"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:3110
+msgid ""
+"Choose the following options: separation characters: <b>comma</b>, encoding: "
+"<b>Unicode UTF8<b/>"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:3233
+msgid "Save your file"
+msgstr ""
+
+#: ../lang/master/tpl/product/import.mtt:3273
+msgid "Then click on the button above \"Choose a file\" and send your file"
+msgstr ""
+
+#: ../lang/master/tpl/base.mtt:3345
+msgid "Close"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/design.mtt:307 ../lang/master/tpl/amapadmin/rights.mtt:40
+msgid "Administration rights"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/design.mtt:454
+msgid "VAT rates"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/design.mtt:640
+msgid "Duty Periods"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/design.mtt:1167
+msgid "Currency"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/rights.mtt:357
+msgid "Add a right"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/rights.mtt:521
+msgid "Actions"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/rights.mtt:833
+msgid "Modify"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/places.mtt:732
+msgid "New delivery place"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/volunteers/default.mtt:451
+msgid "Yes"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/volunteers/default.mtt:486
+msgid "No"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/default.mtt:163
+msgid "members"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/default.mtt:280
+msgid "Edit properties"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/default.mtt:476
+msgid "Choose a logo"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/default.mtt:548
+msgid ""
+"Your group has a public page, You can use it as a micro-website.<br/>Copy-paste "
+"the address of this page and share it !"
+msgstr ""
+
+#: ../lang/master/tpl/amapadmin/default.mtt:1027
+msgid "Display"
+msgstr ""
+
+#: ../lang/master/tpl/error.mtt:341
+msgid "Ouch !"
+msgstr ""
+
+#: ../lang/master/tpl/error.mtt:375
+msgid "An error occurred."
+msgstr ""
+
+#: ../lang/master/tpl/error.mtt:435
+msgid "If the website is unavailable, please try again in few minutes."
+msgstr ""
+
+#: ../lang/master/tpl/error.mtt:524
+msgid "If this happen repeatedly, please let us know so we can solve the issue."
+msgstr ""
+
+#: ../lang/master/tpl/error.mtt:628
+msgid "Technical description of the error"
+msgstr ""
+
+#: ../lang/master/tpl/amap/default.mtt:2042
+msgid "Coordinator"
+msgstr ""
+
+

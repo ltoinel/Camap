@@ -14,6 +14,10 @@ L'application se compose de 3 modules :
 -   CAMAP-ts, codé en [Typescript](https://www.typescriptlang.org/)
 -   une base de données MySQL 8
 
+## Migration Haxe → TypeScript
+
+Ce dépôt a vocation à devenir l'unique projet CAMAP. Le code Haxe est importé dans [`legacy/camap-hx`](legacy/camap-hx) comme référence et sera supprimé au fil du portage. Voir le [plan de migration](docs/migration-haxe.md).
+
 ## Documentation technique
 
 -   Installation

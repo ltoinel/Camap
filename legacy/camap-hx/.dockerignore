@@ -1,0 +1,12 @@
+**/docs
+**/node_modules
+**/build
+**/.vscode
+**/README.md
+**/Dockerfile
+**/*.Dockerfile
+www/index.n \*_/_~
+**/.dockerignore
+.git
+.gitattributes
+.gitignore
