@@ -1,0 +1,104 @@
+::use 'design.mtt'::
+
+<div class="col-md-3">
+	<h2>::_("Contact informations")::</h2>
+	<div class="article">
+		
+		<div style="font-weight:bold;font-size:120%;">::member.getCoupleName(_("et"))::</div>
+		
+		$$nullSafe(::member.address1::)<br/>
+		$$nullSafe(::member.address2::)<br/>
+		$$nullSafe(::member.zipCode::) 
+		$$nullSafe(::member.city::)<br/>
+		<br/>
+		
+		::if member.phone!=null::
+			::_("Phone"):: : ::member.phone::<br/>
+		::end::
+
+		::if member.email!=null::
+			::_("Email"):: : <a href="mailto: ::member.email::">::member.email::</a><br/>
+		::end::
+		
+		::if member.email2!=null::
+			::_("Email"):: : <a href="mailto: ::member.email2::">::member.email2::</a><br/>
+		::end::
+		<br/>
+		<a href="/member/view/::member.id::" class="btn btn-default btn-sm">Retour fiche membre</a>
+		
+		
+	</div>
+	
+</div>
+
+<div class="col-md-9">
+	<h2>::_("Payments")::</h2>
+	<div class="article">
+		<table class="table table-condensed">
+
+			<!-- total -->
+			<tr style="font-size:1.3em;">
+				<td colspan="2"></td>
+				<td class="text-right"><i class="icon icon-info" data-toggle="tooltip" data-placement="left" title="Le solde ne prend en compte que les souscriptions postérieures au 1/01/2023">&nbsp;</i>::_("Balance")::&nbsp;:</td>
+				::if balance<0:: 
+					::set color = "C00"::
+				::else::
+					::set color = "0C0"::
+				::end::
+				<td style="color:#::color::;">
+					::if balance<0:: 
+						-
+					::end::
+				</td>
+				<td style="color:#::color::;">
+					::if(balance<0)::
+						::0-balance::&nbsp;::currency()::
+					::else::
+						::balance::&nbsp;::currency()::
+					::end::
+				</td>
+				<td></td>
+			</tr>
+
+		::foreach t rb.current()::	
+			<tr>
+				$$operation(::t::)		
+			</tr>
+			
+		::end::
+
+		<tr>
+			<th colspan="6" class="text-center">
+				<ul class="pagination">
+					::if rb.paginationStartPage != 1::
+						<li>
+							<a href="?page=::rb.paginationStartPage-1::">
+								<span class="glyphicon glyphicon-backward"></span>
+							</a>
+						</li>
+					::end::
+					::foreach i loopList(rb.paginationStartPage,rb.paginationEndPage)::
+						::if rb.page==i::
+							<li class="active" ><a href="?page=::i::">::i::</a></li>
+						::else::
+							<li><a href="?page=::i::">::i::</a></li>
+						::end::
+					::end::
+					::if rb.paginationEndPage < rb.pages + 1::
+						<li>
+							<a href="?page=::rb.paginationEndPage::">
+								<span class="glyphicon glyphicon-forward"></span>
+							</a>
+						</li>
+					::end::
+				</ul> 
+			</th>
+		</tr>
+		
+		</table>
+		
+		
+				
+	</div>
+</div>
+::end::
