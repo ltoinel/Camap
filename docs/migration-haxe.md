@@ -112,3 +112,13 @@ Exemple : `packages/api-core/test/cron-daily.e2e-spec.ts` (port de `Cron.doDaily
 | Lot | Élément | État |
 | --- | --- | --- |
 | 1 | Cron quotidien (`Cron.doDaily`) | Porté : `src/crons/daily-cron.service.ts` |
+| 1 | Cron horaire (`Cron.doHour` : consignes bénévoles, rôles vacants, notifs distribution, ouverture des commandes, listes producteurs) | À faire |
+| 1 | Cron minute (`Cron.doMinute`) | À faire |
+| 1 | Templates de mails `.mtt` restants (`orderNotif`, `orderSummaryForMember`, `ordersByProduct`, `ordersForGroupContact`, `volunteerUnsuscribed`, `forgottenPassword`, `newPasswordConfirmed`, `notifications/*`) | À faire |
+
+### Point de reprise (13/12/2026)
+
+- Branches : `migration/init-haxe-legacy` (import subtree + ce plan) → `migration/lot1-cron-daily` (cron quotidien). Les deux sont poussées, **aucune PR ouverte** pour l'instant.
+- Le commit du cron quotidien contient `Closes #8` par erreur (#8 est une ancienne PR « Doc » déjà mergée) : à corriger dans la description de la PR.
+- Prochaine étape : ouvrir la PR du lot 1 (cron quotidien), puis porter `Cron.doHour` sur une nouvelle branche `migration/lot1-cron-hour`, en suivant §7 (tests de caractérisation e2e d'abord).
+- Lancer les tests : `docker compose -f docker-compose.test.yml run --rm tests`.
