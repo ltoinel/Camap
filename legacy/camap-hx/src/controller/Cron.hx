@@ -335,72 +335,10 @@ class Cron extends Controller {
 	}
 
 	/**
-		Daily cron job
+		Daily cron job : porté en TypeScript (packages/api-core/src/crons/daily-cron.service.ts).
+		Conservé vide pour les crontabs qui appellent encore cron/daily.
 	**/
-	public function doDaily() {
-		if (!canRun())
-			return;
-
-		app.event(DailyCron(this.now));
-
-		var task = new TransactionWrappedTask("Email digest");
-		task.setTask(function() {
-			sendEmailDigest(task, db.NotificationMail.DAILY); // daily
-			sendEmailDigest(task, db.NotificationMail.COORDINATOR_DAILY); // coordinator daily
-		});
-		task.execute(!App.config.DEBUG);
-
-		var task = new TransactionWrappedTask("Send errors to admin by email");
-		task.setTask(function() {
-			var n = Date.now();
-			var yest24h = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 0, 0, 0);
-			var yest0h = DateTools.delta(yest24h, -1000 * 60 * 60 * 24);
-
-			var errors = sugoi.db.Error.manager.search($date < yest24h && $date > yest0h);
-			if (errors.length > 0) {
-				var report = new StringBuf();
-				report.add("<h1>" + App.current.getTheme().name + " : ERRORS</h1>");
-				for (e in errors) {
-					report.add("<div><pre>" + e.error + " at URL " + e.url + " ( user : " + (e.user != null ? e.user.toString() : "none") + ", IP : " + e.ip
-						+ ")</pre></div><hr/>");
-				}
-
-				var m = new Mail();
-				m.setSender(App.current.getTheme().email.senderEmail, App.current.getTheme().name);
-				m.addRecipient(App.config.get("webmaster_email"));
-				m.setSubject(App.current.getTheme().name + " Errors");
-				m.setHtmlBody(app.processTemplate("mail/message.mtt", {text: report.toString()}));
-				App.sendMail(m);
-			}
-		});
-		task.execute(!App.config.DEBUG);
-
-		var task = new TransactionWrappedTask("Old datas cleaning");
-		task.setTask(function() {
-			task.log("Delete old sessions");
-			sugoi.db.Session.clean();
-		});
-		task.execute(!App.config.DEBUG);
-
-		// Delete old documents of catalogs that have ended 18 months ago
-		var task = new TransactionWrappedTask("Delete old documents");
-		task.setTask(function() {
-			var eighteenMonthsAgo = DateTools.delta(Date.now(), -1000.0 * 60 * 60 * 24 * 30 * 18);
-			var oneDayBefore = DateTools.delta(eighteenMonthsAgo, -1000 * 60 * 60 * 24);
-			task.log('Catalogs that have ended between $oneDayBefore and $eighteenMonthsAgo');
-			// Catalogs that have ended during that time range
-			var endedCatalogs = db.Catalog.manager.search($endDate >= oneDayBefore && $endDate < eighteenMonthsAgo, false);
-			var documents:Array<sugoi.db.EntityFile> = null;
-			for (catalog in endedCatalogs) {
-				documents = sugoi.db.EntityFile.getByEntity('catalog', catalog.id, 'document');
-				for (document in documents) {
-					document.file.delete();
-					document.delete();
-				}
-			}
-		});
-		task.execute(!App.config.DEBUG);
-	}
+	public function doDaily() {}
 
 	function sendEmailDigest(task:TransactionWrappedTask, digest:Int) {
 		var notifications = db.NotificationMail.manager.search($digest == digest, {orderBy: cdate}, false);

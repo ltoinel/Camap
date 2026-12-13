@@ -16,6 +16,7 @@ import { MailsModule } from './mails/mails.module';
 import { MessagesModule } from './messages/messages.module';
 import { PaymentsModule } from './payments/payments.module';
 import { PlacesModule } from './places/places.module';
+import { CronsModule } from './crons/crons.module';
 import { ShopModule } from './shop/shop.module';
 import { ToolsModule } from './tools/tools.module';
 import { UsersModule } from './users/users.module';
@@ -62,6 +63,7 @@ const envFilePath = join(
     PlacesModule,
     FilesModule,
     ShopModule,
+    CronsModule,
   ],
   providers: [
     {

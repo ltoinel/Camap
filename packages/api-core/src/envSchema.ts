@@ -8,6 +8,8 @@ export default yup.object().shape({
 
   FRONT_URL: yup.string().required(),
   CAMAP_HOST: yup.string().required(),
+  // Destinataire du rapport quotidien des erreurs (cron quotidien). Optionnel.
+  WEBMASTER_EMAIL: yup.string().email().notRequired(),
 
   CAMAP_KEY: yup.string().required(),
   JWT_ACCESS_TOKEN_SECRET: yup.string().required(),

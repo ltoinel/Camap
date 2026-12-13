@@ -1,0 +1,10 @@
+{% extends "_layout-camap.twig" %}
+
+{# Rapport quotidien des erreurs, port de Cron.doDaily ("Send errors to admin by email") #}
+{% block content %}
+<h1>{{ theme.name }} : ERRORS</h1>
+{% for e in errors %}
+<div><pre>{{ e.error }} at URL {{ e.url }} ( user : {{ e.user }}, IP : {{ e.ip }})</pre></div>
+<hr/>
+{% endfor %}
+{% endblock %}

@@ -8,7 +8,6 @@ var os = require('os');
  * 
  * * * * * * cd /var/vhosts/appcamap/app.camap.net/www/ && /usr/local/bin/neko index.n cron/minute >> /dev/null 2>&1
  0 * * * * cd /var/vhosts/appcamap/app.camap.net/www/ && /usr/local/bin/neko index.n cron/hour >> /dev/null 2>&1
-15 0 * * * cd /var/vhosts/appcamap/app.camap.net/www/ && /usr/local/bin/neko index.n cron/daily >> /dev/null 2>&1
  */
 @Injectable()
 export class CrontabService {
@@ -40,19 +39,7 @@ export class CrontabService {
       });
   }
 
-  @Cron(CronExpression.EVERY_DAY_AT_MIDNIGHT)
-  daily() {
-    if (!process.env.HX_TRIGGER_CRONS) return;
-    console.log(`CrontabService : calling  ${this.getCamapHaxeUrl()}/cron/daily`);
-    axios
-      .get(`${this.getCamapHaxeUrl()}/cron/daily`)
-      .then((res) => {
-        console.log('CrontabService Ok : ' + res.statusText);
-      })
-      .catch((error) => {
-        console.log('CrontabService Error : ' + error.message);
-      });
-  }
+  // cron/daily n'est plus appelé : porté en TS dans src/crons/daily-cron.service.ts
 
   getCamapHaxeUrl(): string {
     // To test it locally use your local IP address
