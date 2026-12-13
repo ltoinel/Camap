@@ -1,0 +1,19 @@
+{% extends "_layout-group.twig" %}
+
+{# Port de legacy/camap-hx/lang/master/tpl/mail/digest.mtt #}
+{% block styles %}
+<style>
+  .notification { margin-bottom: 10px; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="header-notifications">
+  {{ firstName }}, voici le résumé de vos actions dans le groupe {{ groupName }}
+</div>
+{% for n in notifications %}
+<div class="notification">
+  {{ n | raw }}
+</div>
+{% endfor %}
+{% endblock %}

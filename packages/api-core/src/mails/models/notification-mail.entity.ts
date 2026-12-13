@@ -7,7 +7,7 @@ import { Column, CreateDateColumn, Entity, Index, JoinColumn, ManyToOne, Primary
  * a notification can be stashed in the hourly or daily digest
  */
 
-enum DigestType {
+export enum DigestType {
   HOURLY = 1,
   DAILY = 2,
 

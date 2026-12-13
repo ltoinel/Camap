@@ -14,7 +14,7 @@ La configuration de l'application se fait dans le fichier `config.xml` à la rac
 
 `name` : Nom de l'application (optionnel, absent de `config.xml.dist`).
 
-`webmaster_email` : Email de l'administrateur de l'app (optionnel, absent de `config.xml.dist`). Utilisé par le cron qui envoie chaque nuit la liste des erreurs Haxe enregistrées dans la table `Error`
+`webmaster_email` : Email de l'administrateur de l'app (optionnel, absent de `config.xml.dist`). N'est plus utilisé depuis le portage du cron quotidien en TS : voir `WEBMASTER_EMAIL`
 
 `database` : chaine de configuration de l'accès à la base MySQL sous la forme `mysql://$user:$password@$host/$databaseName`
 
@@ -99,5 +99,7 @@ FRONT_GRAPHQL_URL=http://localhost:3010/graphql
 Note : les variables destinées au navigateur (`CAMAP_HOST`, `CAMAP_BRIDGE_API`, `FRONT_URL`, `FRONT_GRAPHQL_URL`, `MAPBOX_KEY`) ne sont plus figées au build du front. Elles sont lues au démarrage du container camap-hx (fichier `/srv/camapts.env`) et injectées dans `window.__APP_CONFIG__` via le fichier `www/env.js` généré par `camap-hx/entrypoint.sh`.
 
 `HX_TRIGGER_CRONS` : mettre `true` pour que camap-ts déclenche les crons de camap-haxe ( pratique dans des environnements containerisés où la programmation d'une crontab n'est pas simple )
+
+`WEBMASTER_EMAIL` : (optionnel) destinataire du rapport quotidien des erreurs enregistrées dans la table `Error` (cron quotidien TS). Sans cette variable, le rapport n'est pas envoyé.
 
 `THEME_ID` : ID du theme de l'instance, mettre `default` par défaut. [Voir le documentation sur les thème](./theme.md)

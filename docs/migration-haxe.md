@@ -64,7 +64,8 @@ Les distributions, souscriptions et commandes sont **en lecture seule** côté T
 
 - **Strangler fig** : on remplace les fonctionnalités Haxe une par une ; le reverse proxy route chaque URL vers Haxe ou TS. Les deux applis cohabitent jusqu'au dernier lot.
 - **Une PR = une fonctionnalité portée + tests + suppression du code Haxe correspondant** dans `legacy/camap-hx`.
-- **Parité fonctionnelle d'abord**, refonte UX ensuite. Les tests Haxe existants servent de spécification.
+- **Parité fonctionnelle d'abord**, refonte UX ensuite.
+- **Tests de caractérisation avant tout portage** (voir §7).
 - Chaque évolution de schéma passe par une migration TypeORM (`packages/api-core/src/migrations`).
 
 ## 5. Lots
@@ -86,8 +87,28 @@ Estimation : ~20 000 lignes de Haxe serveur + 116 templates ; les lots 3 à 5 re
 
 ## 6. Définition de "terminé" pour une fonctionnalité
 
+- [ ] Tests de caractérisation écrits **avant** le code TS, à partir du code Haxe (voir §7)
 - [ ] Logique métier dans un service NestJS, exposée en GraphQL
 - [ ] Écran(s) React équivalents
 - [ ] Tests unitaires/e2e couvrant les cas des tests Haxe d'origine
 - [ ] Route basculée vers TS dans le reverse proxy
 - [ ] Code Haxe (contrôleur, service, templates, entité si plus utilisée) supprimé de `legacy/camap-hx`
+
+## 7. Tests avant migration
+
+Les tests Haxe (`legacy/camap-hx/src/test/*`) ne sont plus maintenus et ne peuvent pas tourner sans Haxe/Neko. Ils ne couvrent d'ailleurs qu'une petite partie du code (27 tests). On ne peut donc pas s'appuyer sur eux pour détecter les régressions.
+
+Règle : **aucune fonctionnalité n'est portée sans tests qui décrivent d'abord son comportement Haxe.**
+
+1. Lire le code Haxe (contrôleur, service, entité, et Sugoï si besoin) et en déduire les cas : nominal, limites (bornes de dates, valeurs nulles), erreurs.
+2. Écrire ces cas en tests Jest, en e2e (`packages/api-core/test/*.e2e-spec.ts`, vraie base MySQL) dès que des requêtes SQL ou des dates sont en jeu, en unitaire sinon. Reprendre aussi les cas des tests Haxe existants.
+3. Commenter chaque test avec la source Haxe d'origine. Un écart de comportement volontaire (bug corrigé, texte traduit…) est signalé par `ÉCART VOLONTAIRE` dans le test et mentionné dans la PR.
+4. Porter le code jusqu'à ce que les tests passent, puis lancer toute la suite (`docker compose -f docker-compose.test.yml run --rm tests`).
+
+Exemple : `packages/api-core/test/cron-daily.e2e-spec.ts` (port de `Cron.doDaily`).
+
+## 8. Avancement
+
+| Lot | Élément | État |
+| --- | --- | --- |
+| 1 | Cron quotidien (`Cron.doDaily`) | Porté : `src/crons/daily-cron.service.ts` |
